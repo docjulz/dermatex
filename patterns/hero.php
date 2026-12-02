@@ -7,8 +7,8 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"tagName":"section","className":"dx-hero","layout":{"type":"constrained","wideSize":"1312px"},"anchor":"hero"} -->
-<section id="hero" class="wp-block-group dx-hero">
+<!-- wp:group {"tagName":"section","className":"dx-hero","style":{"spacing":{"padding":{"left":"var(\u002d\u002dwp\u002d\u002dstyle\u002d\u002droot\u002d\u002dpadding-left)","right":"var(\u002d\u002dwp\u002d\u002dstyle\u002d\u002droot\u002d\u002dpadding-right)"}}},"layout":{"type":"constrained","wideSize":"1312px"},"anchor":"hero"} -->
+<section id="hero" class="wp-block-group dx-hero" style="padding-right:var(--wp--style--root--padding-right);padding-left:var(--wp--style--root--padding-left)">
 
 <!-- wp:group {"align":"wide","className":"dx-hero__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide dx-hero__grid">
