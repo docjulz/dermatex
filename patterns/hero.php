@@ -22,7 +22,7 @@
 <h1 class="wp-block-heading">Non-Surgical Hair Replacement in Orange County</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>Custom hair systems for men and women, fitted privately in Laguna Hills. Trusted by Orange County clients for 30+ years.</p>
+<p>Custom hair systems for men and women, fitted privately in Laguna Hills. Trusted by Orange County clients for 40+ years.</p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons -->
 <div class="wp-block-buttons">
@@ -33,7 +33,7 @@
 <!-- /wp:buttons -->
 <!-- wp:html -->
 <form class="dx-callback" novalidate onsubmit="return false">
-	<label for="dx-hero-phone">Mobile phone</label>
+	<label for="dx-hero-phone">Let Us Call You</label>
 	<div class="dx-callback__row">
 		<input id="dx-hero-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Your phone number">
 		<button type="submit">Call Me</button>
@@ -101,7 +101,7 @@
 <!-- wp:group {"className":"dx-trust","layout":{"type":"constrained","wideSize":"1312px"}} -->
 <div class="wp-block-group dx-trust">
 <!-- wp:html -->
-<ul class="alignwide"><li>30+ Years Serving Orange County</li><li>Private Consultations</li><li>Non-Surgical</li><li>Laguna Hills, CA</li></ul>
+<ul class="alignwide"><li>Serving Orange County Since 1986</li><li>Private Consultations</li><li>Non-Surgical</li><li>Laguna Hills, CA</li></ul>
 <!-- /wp:html -->
 </div>
 <!-- /wp:group -->
