@@ -7,11 +7,11 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"tagName":"section","className":"dx-hero","style":{"spacing":{"padding":{"left":"var(\u002d\u002dwp\u002d\u002dstyle\u002d\u002droot\u002d\u002dpadding-left)","right":"var(\u002d\u002dwp\u002d\u002dstyle\u002d\u002droot\u002d\u002dpadding-right)"}}},"layout":{"type":"constrained","wideSize":"1312px"},"anchor":"hero"} -->
-<section id="hero" class="wp-block-group dx-hero" style="padding-right:var(--wp--style--root--padding-right);padding-left:var(--wp--style--root--padding-left)">
+<!-- wp:group {"tagName":"section","className":"dx-hero","layout":{"type":"constrained","wideSize":"1312px"},"anchor":"hero"} -->
+<section id="hero" class="wp-block-group dx-hero">
 
-<!-- wp:group {"align":"wide","className":"dx-hero__grid","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide dx-hero__grid">
+<!-- wp:group {"align":"wide","className":"dx-hero__grid","style":{"spacing":{"padding":{"left":"calc(var(\u002d\u002dwp\u002d\u002dstyle\u002d\u002droot\u002d\u002dpadding-left) - max(0px, (100vw - 1312px) / 2))","right":"calc(var(\u002d\u002dwp\u002d\u002dstyle\u002d\u002droot\u002d\u002dpadding-right) - max(0px, (100vw - 1312px) / 2))"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide dx-hero__grid" style="padding-right:calc(var(--wp--style--root--padding-right) - max(0px, (100vw - 1312px) / 2));padding-left:calc(var(--wp--style--root--padding-left) - max(0px, (100vw - 1312px) / 2))">
 
 <!-- wp:group {"className":"dx-hero__card","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-hero__card">
