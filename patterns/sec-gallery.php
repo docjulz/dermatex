@@ -20,7 +20,7 @@
 <div class="wp-block-group dx-tile dx-cat-men dx-cat-hair-systems dx-tile--compare">
 <!-- wp:group {"className":"dx-tile__compare","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile__compare">
-<!-- wp:dermatex/compare {"placeholderBefore":"Approved before photo pending","placeholderAfter":"Approved after photo pending","caption":""} /-->
+<!-- wp:dermatex/compare {"beforeUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/monique-before.jpg' ) ); ?>","beforeAlt":"Monique before hair replacement","afterUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/monique-after.jpg' ) ); ?>","afterAlt":"Monique after hair replacement","placeholderBefore":"Approved before photo pending","placeholderAfter":"Approved after photo pending","caption":"Drag to compare"} /-->
 
 </div>
 <!-- /wp:group -->
@@ -44,7 +44,7 @@
 <!-- wp:group {"className":"dx-tile dx-cat-men dx-cat-hair-systems","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile dx-cat-men dx-cat-hair-systems">
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-tile__img"} -->
-<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-man-beach.jpg' ) ); ?>" alt="A man walking on a beach"/></figure>
+<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( content_url( '/uploads/2025/07/smp-scalp-micropigmentation-laguna-hills-ca.jpg' ) ); ?>" alt="Smiling man with a natural hairline"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"dx-tile__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile__body">
@@ -66,7 +66,7 @@
 <!-- wp:group {"className":"dx-tile dx-cat-women","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile dx-cat-women">
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-tile__img"} -->
-<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-woman-garden.jpg' ) ); ?>" alt="A smiling woman outdoors"/></figure>
+<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( content_url( '/uploads/2024/05/womens-hair-extensions-laguna-hills.jpg' ) ); ?>" alt="Woman with long natural hair"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"dx-tile__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile__body">
@@ -88,7 +88,7 @@
 <!-- wp:group {"className":"dx-tile dx-cat-men dx-cat-smp","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile dx-cat-men dx-cat-smp">
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-tile__img"} -->
-<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-man-bench.jpg' ) ); ?>" alt="A man sitting on a bench by the coast"/></figure>
+<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( content_url( '/uploads/2022/02/virtual-reality-mens-hair-replacement-orange-county-california.jpg' ) ); ?>" alt="Man with a natural-looking hairline"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"dx-tile__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile__body">
@@ -110,7 +110,7 @@
 <!-- wp:group {"className":"dx-tile dx-cat-men dx-cat-women","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile dx-cat-men dx-cat-women">
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-tile__img"} -->
-<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-studio-consult.jpg' ) ); ?>" alt="A specialist and a client talking at a table"/></figure>
+<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( content_url( '/uploads/2025/04/dermatex-hair-replacement-orange-county-ca.jpg' ) ); ?>" alt="Dermatex Hair Replacement studio in Laguna Hills"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"dx-tile__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile__body">
@@ -132,7 +132,7 @@
 <!-- wp:group {"className":"dx-tile dx-cat-women dx-cat-extensions","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile dx-cat-women dx-cat-extensions">
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-tile__img"} -->
-<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-hair-swatches.jpg' ) ); ?>" alt="Hair color swatches beside a comb"/></figure>
+<figure class="wp-block-image size-large dx-tile__img"><img src="<?php echo esc_url( content_url( '/uploads/2024/09/hair-myths-california.jpg' ) ); ?>" alt="Close-up of healthy braided hair"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"dx-tile__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-tile__body">

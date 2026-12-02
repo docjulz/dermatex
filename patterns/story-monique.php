@@ -37,7 +37,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"dx-stack","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-stack">
-<!-- wp:dermatex/compare {"placeholderBefore":"Photo: Monique before. Matching angle and natural light. Client to supply.","placeholderAfter":"Photo: Monique after, relaxed in everyday life. Client to supply.","caption":"Drag to compare · Real client photos to be supplied"} /-->
+<!-- wp:dermatex/compare {"beforeUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/monique-before.jpg' ) ); ?>","beforeAlt":"Monique before hair replacement","afterUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/monique-after.jpg' ) ); ?>","afterAlt":"Monique after hair replacement","placeholderBefore":"Photo: Monique before. Matching angle and natural light. Client to supply.","placeholderAfter":"Photo: Monique after, relaxed in everyday life. Client to supply.","caption":"Drag to compare"} /-->
 
 </div>
 <!-- /wp:group -->

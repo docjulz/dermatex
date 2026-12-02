@@ -14,7 +14,7 @@
 <!-- wp:group {"className":"dx-grid dx-grid--2 dx-split","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-grid dx-grid--2 dx-split">
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-split__img"} -->
-<figure class="wp-block-image size-large dx-split__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-man-beach.jpg' ) ); ?>" alt="A man walking on a beach at sunset"/></figure>
+<figure class="wp-block-image size-large dx-split__img"><img src="<?php echo esc_url( content_url( '/uploads/2025/07/smp-scalp-micropigmentation-laguna-hills-ca.jpg' ) ); ?>" alt="Smiling man with a natural hairline"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"dx-stack","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-stack">

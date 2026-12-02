@@ -13,7 +13,7 @@
 <div class="wp-block-group alignwide dx-grid dx-grid--2">
 <!-- wp:group {"className":"dx-stack","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-stack">
-<!-- wp:dermatex/compare {"placeholderBefore":"Photo: Spencer before. Matching angle and natural light. Client to supply.","placeholderAfter":"Photo: Spencer after, outdoors, relaxed smile, no hat. Client to supply.","caption":"Drag to compare · Real client photos to be supplied"} /-->
+<!-- wp:dermatex/compare {"beforeUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/spencer-before.jpg' ) ); ?>","beforeAlt":"Spencer before hair replacement","afterUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/spencer-after.jpg' ) ); ?>","afterAlt":"Spencer after hair replacement","placeholderBefore":"Photo: Spencer before. Matching angle and natural light. Client to supply.","placeholderAfter":"Photo: Spencer after, outdoors, relaxed smile, no hat. Client to supply.","caption":"Drag to compare"} /-->
 <!-- wp:paragraph {"className":"dx-ph dx-ph--video"} -->
 <p class="dx-ph dx-ph--video"><strong>Video / client approved content</strong>Watch Spencer’s story. Replace with a YouTube Embed block.</p>
 <!-- /wp:paragraph -->

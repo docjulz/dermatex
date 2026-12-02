@@ -58,9 +58,9 @@
 
 </div>
 <!-- /wp:group -->
-<!-- wp:paragraph {"className":"dx-ph dx-ph--tall"} -->
-<p class="dx-ph dx-ph--tall"><strong>Photo / client to supply</strong>The Laguna Hills studio interior. Welcoming, private and filled with natural light.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"aspectRatio":"4/5","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( content_url( '/uploads/2025/11/dermatexhair-orange-county-ca.webp' ) ); ?>" alt="Dermatex Hair Replacement studio building in Laguna Hills" style="border-radius:16px;aspect-ratio:4/5;object-fit:cover"/></figure>
+<!-- /wp:image -->
 
 </div>
 <!-- /wp:group -->

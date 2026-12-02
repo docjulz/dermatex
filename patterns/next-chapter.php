@@ -28,9 +28,9 @@
 
 </div>
 <!-- /wp:group -->
-<!-- wp:paragraph {"className":"dx-ph dx-ph--tall"} -->
-<p class="dx-ph dx-ph--tall"><strong>Photo / client to supply</strong>Soft natural light at the coast. Quiet, reassuring moment.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"aspectRatio":"4/5","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( content_url( '/uploads/2021/11/cesare-regazzi-CNC-hair-system.jpg' ) ); ?>" alt="Woman at the ocean with natural hair" style="border-radius:16px;aspect-ratio:4/5;object-fit:cover"/></figure>
+<!-- /wp:image -->
 
 </div>
 <!-- /wp:group -->

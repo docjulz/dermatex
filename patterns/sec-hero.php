@@ -10,7 +10,7 @@
 <!-- wp:group {"tagName":"section","className":"dx-subhero dx-subpage--info","layout":{"type":"constrained","wideSize":"1312px"}} -->
 <section class="wp-block-group dx-subhero dx-subpage--info">
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"dx-subhero__bg"} -->
-<figure class="wp-block-image size-full dx-subhero__bg"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-studio-consult.jpg' ) ); ?>" alt=""/></figure>
+<figure class="wp-block-image size-full dx-subhero__bg"><img src="<?php echo esc_url( content_url( '/uploads/2025/02/Dermatex-Hair-Replacement-Orange-County-CA-Men-Women.jpg' ) ); ?>" alt=""/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide">

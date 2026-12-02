@@ -21,7 +21,7 @@
 <div class="wp-block-group dx-grid dx-grid--2">
 <!-- wp:group {"className":"dx-card dx-resultcard","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-card dx-resultcard">
-<!-- wp:dermatex/compare {"placeholderBefore":"Approved before photo pending","placeholderAfter":"Approved after photo pending","caption":""} /-->
+<!-- wp:dermatex/compare {"beforeUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/monique-before.jpg' ) ); ?>","beforeAlt":"Monique before hair replacement","afterUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/monique-after.jpg' ) ); ?>","afterAlt":"Monique after hair replacement","placeholderBefore":"Approved before photo pending","placeholderAfter":"Approved after photo pending","caption":"Drag to compare"} /-->
 <!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">SMP / example 1</h3>
 <!-- /wp:heading -->
@@ -33,7 +33,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"dx-card dx-resultcard","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-card dx-resultcard">
-<!-- wp:dermatex/compare {"placeholderBefore":"Approved before photo pending","placeholderAfter":"Approved after photo pending","caption":""} /-->
+<!-- wp:dermatex/compare {"beforeUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/spencer-before.jpg' ) ); ?>","beforeAlt":"Spencer before hair replacement","afterUrl":"<?php echo esc_url( content_url( '/uploads/2026/12/spencer-after.jpg' ) ); ?>","afterAlt":"Spencer after hair replacement","placeholderBefore":"Approved before photo pending","placeholderAfter":"Approved after photo pending","caption":"Drag to compare"} /-->
 <!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">SMP / example 2</h3>
 <!-- /wp:heading -->

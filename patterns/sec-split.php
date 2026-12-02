@@ -46,7 +46,7 @@
 </div>
 <!-- /wp:group -->
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none","lightbox":{"enabled":true},"className":"dx-split__img"} -->
-<figure class="wp-block-image size-large dx-split__img"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/sample-man-bench.jpg' ) ); ?>" alt="A man sitting on a bench by the coast"/></figure>
+<figure class="wp-block-image size-large dx-split__img"><img src="<?php echo esc_url( content_url( '/uploads/2022/02/virtual-reality-mens-hair-replacement-orange-county-california.jpg' ) ); ?>" alt="Man with a natural-looking hairline"/></figure>
 <!-- /wp:image -->
 
 </div>

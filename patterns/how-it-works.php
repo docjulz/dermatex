@@ -41,9 +41,9 @@
 <div class="wp-block-group dx-grid dx-grid--4">
 <!-- wp:group {"anchor":"men","className":"dx-product","layout":{"type":"default"}} -->
 <div id="men" class="wp-block-group dx-product">
-<!-- wp:paragraph {"className":"dx-ph"} -->
-<p class="dx-ph"><strong>Photo / client to supply</strong>Men’s hair system detail, natural hairline.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( content_url( '/uploads/2020/12/mens-hair-replacement-hairline-closeup.jpg' ) ); ?>" alt="Close-up of a natural men’s hairline" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
 <!-- wp:group {"className":"dx-product__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-product__body">
 <!-- wp:heading {"level":3} -->
@@ -63,9 +63,9 @@
 <!-- /wp:group -->
 <!-- wp:group {"anchor":"women","className":"dx-product","layout":{"type":"default"}} -->
 <div id="women" class="wp-block-group dx-product">
-<!-- wp:paragraph {"className":"dx-ph"} -->
-<p class="dx-ph"><strong>Photo / client to supply</strong>Women’s natural hair detail in soft daylight.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( content_url( '/uploads/2024/09/hair-myths-california.jpg' ) ); ?>" alt="Woman’s natural hair braid in soft daylight" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
 <!-- wp:group {"className":"dx-product__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-product__body">
 <!-- wp:heading {"level":3} -->
@@ -85,9 +85,9 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"dx-product","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-product">
-<!-- wp:paragraph {"className":"dx-ph"} -->
-<p class="dx-ph"><strong>Photo / client to supply</strong>Approved medical hair solution, sensitively presented.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( content_url( '/uploads/2021/09/human-hair-wigs-orange-county.jpg' ) ); ?>" alt="Woman with a natural-looking human hair wig" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
 <!-- wp:group {"className":"dx-product__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-product__body">
 <!-- wp:heading {"level":3} -->
@@ -107,9 +107,9 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"dx-product","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-product">
-<!-- wp:paragraph {"className":"dx-ph"} -->
-<p class="dx-ph"><strong>Photo / client to supply</strong>DermaStrand hair addition detail.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( content_url( '/uploads/2024/12/DermaStrand-Orange-County-scaled-1.jpg' ) ); ?>" alt="DermaStrand hair addition for women" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
 <!-- wp:group {"className":"dx-product__body","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-product__body">
 <!-- wp:heading {"level":3} -->
