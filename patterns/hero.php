@@ -82,7 +82,6 @@
 
 <!-- wp:html -->
 <div class="dx-slider__ui">
-<div class="dx-slider__dots"></div>
 <div class="dx-slider__controls">
 	<button type="button" class="dx-slider__btn dx-slider__prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
 	<button type="button" class="dx-slider__btn dx-slider__toggle" aria-pressed="false" aria-label="Pause slideshow"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>

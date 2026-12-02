@@ -7,7 +7,7 @@ Description: Custom block theme designed and developed by Julian Miller of South
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 0.6.3
+Version: 0.6.4
 License: Proprietary
 Text Domain: dermatex
 */
@@ -144,11 +144,8 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-slider__slide:nth-child(3) { --fx: 100%; --fy: 60%; --mx: 50%; --my: 60%; }
 /* Subtle controls, bottom right: tiny dots, then small ghost buttons. Dots keep a 24px hit area. */
 .dx-slider__ui { position: absolute; z-index: 5; bottom: 20px; right: max(clamp(20px, 5.2vw, 64px), calc((100% - 1312px) / 2)); display: flex; align-items: center; gap: 12px; }
-.dx-slider__dots { display: flex; }
-.dx-slider__dot { width: 24px; height: 24px; border: 0; background: transparent; cursor: pointer; position: relative; padding: 0; }
-.dx-slider__dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: rgba(255, 255, 255, .55); box-shadow: 0 0 0 1px rgba(17, 27, 46, .35); transition: background 200ms ease, transform 200ms ease; }
-.dx-slider__dot:hover::after { background: rgba(255, 255, 255, .85); }
-.dx-slider__dot[aria-current="true"]::after { background: #fff; transform: scale(1.35); }
+/* v0.6.4: dots removed; prev / pause / next only. The JS still builds the dots, so keep them hidden. */
+.dx-slider__dots { display: none; }
 .dx-slider__controls { display: flex; align-items: center; gap: 4px; }
 .dx-slider__btn { width: 32px; height: 32px; border: 0; border-radius: 50%; background: rgba(17, 27, 46, .35); color: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; transition: background 200ms ease; }
 .dx-slider__btn:hover { background: rgba(17, 27, 46, .65); }
