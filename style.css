@@ -7,7 +7,7 @@ Description: Custom block theme for Dermatex Hair Replacement Center (Direction 
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 0.5.1
+Version: 0.6.0
 License: Proprietary
 Text Domain: dermatex
 */
@@ -96,14 +96,20 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-footer a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Hero ---------- */
-.dx-hero { background: var(--wp--preset--color--soft); padding-block: 40px; }
-@media (min-width: 1200px) { .dx-hero { padding-block: 64px; } }
-.dx-hero__grid { display: grid; gap: 24px; align-items: stretch; grid-template-columns: 1fr; }
-@media (min-width: 768px) { .dx-hero__grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
-.dx-hero__card { background: var(--wp--preset--color--canvas); border-radius: 16px; padding: 32px 24px; display: flex; flex-direction: column; gap: 24px; justify-content: center; }
-@media (min-width: 1200px) { .dx-hero__card { padding: 48px; } }
+/* v0.6.0: full-width slider behind the card. 75vh on desktop; stacked (image, then card) below 1100px.
+   Per-slide focal points: --fx/--fy (desktop) and --mx/--my (stacked) on .dx-slider__slide:nth-child(n) further down. */
+.dx-hero { position: relative; isolation: isolate; display: flex; flex-direction: column; background: var(--wp--preset--color--canvas); padding: 0; }
+.dx-hero > .dx-slider { order: -1; position: relative; width: 100%; max-width: none; margin: 0 !important; height: clamp(320px, 72vw, 560px); }
+.dx-hero__grid { width: 100%; padding-block: 8px 40px; }
+.dx-hero__card { display: flex; flex-direction: column; gap: 24px; padding: 24px 0 0; }
 .dx-hero__card h1 { margin: 0; }
 .dx-hero__card p { margin: 0; }
+@media (min-width: 1100px) {
+	.dx-hero { display: block; min-height: 75vh; background: var(--wp--preset--color--primary); }
+	.dx-hero > .dx-slider { position: absolute; inset: 0; height: auto; z-index: 0; }
+	.dx-hero__grid { position: relative; z-index: 2; display: flex; align-items: center; min-height: 75vh; box-sizing: border-box; padding-block: 56px; pointer-events: none; }
+	.dx-hero__card { pointer-events: auto; width: min(100%, 520px); background: var(--wp--preset--color--canvas); border-radius: 16px; padding: 40px 44px; box-shadow: 0 12px 40px rgba(17, 27, 46, .18); }
+}
 
 /* Call-me form (visual placeholder; wired later) */
 .dx-callback { display: grid; gap: 8px; }
@@ -115,28 +121,34 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-callback small { font-size: 14px; color: var(--wp--preset--color--muted); }
 
 /* ---------- Slider ---------- */
-.dx-slider { position: relative; border-radius: 16px; overflow: hidden; min-height: 360px; background: var(--wp--preset--color--silver); }
-@media (min-width: 768px) { .dx-slider { min-height: 100%; } }
+.dx-slider { position: relative; overflow: hidden; background: var(--wp--preset--color--silver); }
 .dx-slider__track { position: absolute; inset: 0; }
-.dx-slider__slide { position: absolute; inset: 0; margin: 0 !important; opacity: 0; visibility: hidden; transition: opacity 400ms ease, visibility 0s linear 400ms; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px 24px 80px; background: var(--wp--preset--color--silver); }
+.dx-slider__slide { position: absolute; inset: 0; margin: 0 !important; padding: 0; opacity: 0; visibility: hidden; transition: opacity 700ms ease, visibility 0s linear 700ms; background: var(--wp--preset--color--silver); }
 .dx-slider__slide:first-child { opacity: 1; visibility: visible; }
 .dx-slider.is-ready .dx-slider__slide:first-child:not(.is-active) { opacity: 0; visibility: hidden; }
 .dx-slider__slide.is-active { opacity: 1; visibility: visible; transition-delay: 0s; z-index: 1; }
-.dx-slider__slide img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
-.dx-slider__ph { position: relative; max-width: 420px; background: var(--wp--preset--color--canvas); border-radius: 8px; padding: 16px; font-size: 14px; line-height: 22px; margin: 0; }
-.dx-slider__ph strong { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4px; }
-.dx-slider__controls { position: absolute; z-index: 5; top: 16px; right: 16px; display: flex; align-items: center; gap: 8px; background: var(--wp--preset--color--canvas); border-radius: 999px; padding: 6px; }
-.dx-slider__btn { width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--wp--preset--color--primary); color: var(--wp--preset--color--surface); display: grid; place-items: center; cursor: pointer; padding: 0; }
-.dx-slider__btn:hover { background: var(--wp--preset--color--hover); }
-.dx-slider__btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.dx-slider__slide img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; margin: 0; object-position: var(--mx, 50%) var(--my, 50%); }
+@media (min-width: 1100px) { .dx-slider__slide img { object-position: var(--fx, 75%) var(--fy, 50%); } }
+.dx-flip img { transform: scaleX(-1); }
+/* Focal points: where the couple sits in each photo, so they stay right of the card (desktop) or centred (stacked). */
+.dx-slider__slide:nth-child(1) { --fx: 100%; --fy: 35%; --mx: 50%; --my: 35%; }
+.dx-slider__slide:nth-child(2) { --fx: 100%; --fy: 60%; --mx: 85%; --my: 60%; }
+.dx-slider__slide:nth-child(3) { --fx: 100%; --fy: 60%; --mx: 50%; --my: 60%; }
+/* Subtle controls, bottom right: tiny dots, then small ghost buttons. Dots keep a 24px hit area. */
+.dx-slider__ui { position: absolute; z-index: 5; bottom: 20px; right: max(clamp(20px, 5.2vw, 64px), calc((100% - 1312px) / 2)); display: flex; align-items: center; gap: 12px; }
+.dx-slider__dots { display: flex; }
+.dx-slider__dot { width: 24px; height: 24px; border: 0; background: transparent; cursor: pointer; position: relative; padding: 0; }
+.dx-slider__dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: rgba(255, 255, 255, .55); box-shadow: 0 0 0 1px rgba(17, 27, 46, .35); transition: background 200ms ease, transform 200ms ease; }
+.dx-slider__dot:hover::after { background: rgba(255, 255, 255, .85); }
+.dx-slider__dot[aria-current="true"]::after { background: #fff; transform: scale(1.35); }
+.dx-slider__controls { display: flex; align-items: center; gap: 4px; }
+.dx-slider__btn { width: 32px; height: 32px; border: 0; border-radius: 50%; background: rgba(17, 27, 46, .35); color: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; transition: background 200ms ease; }
+.dx-slider__btn:hover { background: rgba(17, 27, 46, .65); }
+.dx-slider__btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .dx-slider__toggle .i-play { display: none; }
 .dx-slider__toggle[aria-pressed="true"] .i-play { display: block; }
 .dx-slider__toggle[aria-pressed="true"] .i-pause { display: none; }
-.dx-slider__dots { position: absolute; z-index: 5; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; gap: 4px; background: var(--wp--preset--color--canvas); border-radius: 999px; padding: 2px 6px; }
-.dx-slider__dot { width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; position: relative; padding: 0; }
-.dx-slider__dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; border: 2px solid var(--wp--preset--color--primary); background: transparent; }
-.dx-slider__dot[aria-current="true"]::after { background: var(--wp--preset--color--primary); }
-.dx-slider:not(.is-ready) .dx-slider__controls, .dx-slider:not(.is-ready) .dx-slider__dots { display: none; }
+.dx-slider:not(.is-ready) .dx-slider__ui { display: none; }
 
 /* ---------- Trust bar ---------- */
 .dx-trust { background: var(--wp--preset--color--gold); color: var(--wp--preset--color--primary); padding-block: 16px; }

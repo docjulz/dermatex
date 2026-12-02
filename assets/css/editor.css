@@ -1,8 +1,8 @@
 /* Editor-only helpers: show everything editable, since the front-end JS does not run here. */
 .editor-styles-wrapper .dx-slider { min-height: 0; overflow: visible; background: transparent; }
 .editor-styles-wrapper .dx-slider__track { position: static; display: grid; gap: 16px; }
-.editor-styles-wrapper .dx-slider__slide { position: relative; inset: auto; opacity: 1 !important; visibility: visible !important; min-height: 220px; border-radius: 16px; padding: 24px; }
-.editor-styles-wrapper .dx-slider__controls, .editor-styles-wrapper .dx-slider__dots { display: none; }
+.editor-styles-wrapper .dx-slider__slide { position: relative; inset: auto; opacity: 1 !important; visibility: visible !important; min-height: 220px; border-radius: 16px; padding: 0; overflow: hidden; }
+.editor-styles-wrapper .dx-slider__ui { display: none; }
 .editor-styles-wrapper .dx-reveal { opacity: 1; transform: none; }
 .editor-styles-wrapper .dx-header { position: static; }
 .editor-styles-wrapper .dx-mobile-bar { display: none; }
@@ -21,3 +21,9 @@
    side padding; the live site lets each section run edge to edge and handles its own inner width. */
 .editor-styles-wrapper .is-root-container.has-global-padding { padding-left: 0 !important; padding-right: 0 !important; }
 .editor-styles-wrapper .is-root-container > :where(.wp-block, .block-list-appender) { max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; }
+
+/* v0.6.0: hero. Show it as a plain stack in the editor: card, then each slide as a 220px image band. */
+.editor-styles-wrapper .dx-hero { display: block !important; min-height: 0 !important; background: var(--wp--preset--color--canvas) !important; }
+.editor-styles-wrapper .dx-hero > .dx-slider { position: relative !important; inset: auto !important; height: auto !important; order: 0; }
+.editor-styles-wrapper .dx-hero__grid { min-height: 0 !important; pointer-events: auto !important; padding-block: 24px !important; display: block !important; }
+.editor-styles-wrapper .dx-hero__card { width: auto !important; box-shadow: none !important; padding: 16px 0 !important; }

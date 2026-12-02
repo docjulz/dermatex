@@ -26,7 +26,7 @@
 		var toggle = root.querySelector( '.dx-slider__toggle' );
 		var dotsEl = root.querySelector( '.dx-slider__dots' );
 		var live   = root.querySelector( '.dx-slider__live' );
-		var delay  = parseInt( root.getAttribute( 'data-interval' ), 10 ) || 6000;
+		var delay  = parseInt( root.getAttribute( 'data-interval' ), 10 ) || 2000;
 		var index  = 0;
 		var timer  = null;
 		var playing = root.getAttribute( 'data-autoplay' ) !== 'false' && ! reduce.matches;

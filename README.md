@@ -90,3 +90,13 @@ Or edit directly over SFTP or the Hostinger file manager in `wp-content/themes/d
 - Wire the "Call Me" form backend
 - Full contrast and keyboard audit before launch
 - Turn off the noindex setting at launch (Settings > Reading)
+
+## Homepage hero (v0.6.0)
+
+`patterns/hero.php` is a full-width, 75vh slider with the card (headline, buttons, Call Me form) on the left. Below 1100px it stacks: image first, then the card.
+
+- Slide interval: 2 seconds (`|| 2000` in `initSlider`, `assets/js/site.js`). Pause button and prev/next stay available (WCAG: autoplay needs a pause control).
+- Controls: small dots plus ghost buttons, bottom right (`.dx-slider__ui`).
+- Photos: three Unsplash stand-ins hotlinked from images.unsplash.com (Unsplash License, free to use). Replace them with client photos, or upload the Unsplash files to the Media Library, before launch. The first slide uses `dx-flip` (mirrored in CSS) so the couple sits on the right.
+- Focal points: `--fx/--fy` (desktop) and `--mx/--my` (stacked) per slide in `style.css` (`.dx-slider__slide:nth-child(n)`). Set the x value to where the couple sits in the photo; 100% pushes the photo's right edge into view.
+- The Home page content lives in the database, so after deploying: select the old hero and trust-bar groups, delete them, and insert the pattern "Homepage hero (slider)" at the top.

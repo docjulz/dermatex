@@ -44,6 +44,9 @@
 </div>
 <!-- /wp:group -->
 
+</div>
+<!-- /wp:group -->
+
 <!-- wp:group {"className":"dx-slider","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-slider">
 
@@ -52,25 +55,25 @@
 
 <!-- wp:group {"className":"dx-slider__slide","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-slider__slide">
-<!-- wp:paragraph {"className":"dx-slider__ph"} -->
-<p class="dx-slider__ph"><strong>Photo / client to supply</strong>A confident man and woman together on the Southern California coast. Candid, natural light. Adults 40–65.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"dx-flip"} -->
+<figure class="wp-block-image size-full dx-flip"><img src="https://images.unsplash.com/photo-1700504264315-d73a9328848b?auto=format&fit=crop&w=2000&q=70" alt="Man and woman smiling at each other on the beach"/></figure>
+<!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"dx-slider__slide","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-slider__slide">
-<!-- wp:paragraph {"className":"dx-slider__ph"} -->
-<p class="dx-slider__ph"><strong>Photo / client to supply</strong>Slide 2. A relaxed everyday moment. Natural light, no staged stock poses.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://images.unsplash.com/photo-1751389754177-9f6e247e8982?auto=format&fit=crop&w=2000&q=70" alt="Couple walking hand in hand along the shoreline"/></figure>
+<!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"dx-slider__slide","layout":{"type":"default"}} -->
 <div class="wp-block-group dx-slider__slide">
-<!-- wp:paragraph {"className":"dx-slider__ph"} -->
-<p class="dx-slider__ph"><strong>Photo / client to supply</strong>Slide 3. A quiet coastal moment. Face-safe crop; never cut the hairline.</p>
-<!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://images.unsplash.com/photo-1656952468719-e1597117b300?auto=format&fit=crop&w=2000&q=70" alt="Couple standing together on the beach looking out at the water"/></figure>
+<!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 
@@ -78,17 +81,16 @@
 <!-- /wp:group -->
 
 <!-- wp:html -->
+<div class="dx-slider__ui">
+<div class="dx-slider__dots"></div>
 <div class="dx-slider__controls">
 	<button type="button" class="dx-slider__btn dx-slider__prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
 	<button type="button" class="dx-slider__btn dx-slider__toggle" aria-pressed="false" aria-label="Pause slideshow"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>
 	<button type="button" class="dx-slider__btn dx-slider__next" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
-<div class="dx-slider__dots"></div>
+</div>
 <p class="dx-slider__live screen-reader-text" aria-live="polite"></p>
 <!-- /wp:html -->
-
-</div>
-<!-- /wp:group -->
 
 </div>
 <!-- /wp:group -->
