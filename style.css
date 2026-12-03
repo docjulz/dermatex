@@ -7,7 +7,7 @@ Description: Custom block theme designed and developed by Julian Miller of South
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 0.6.7
+Version: 0.6.8
 License: Proprietary
 Text Domain: dermatex
 */
@@ -74,6 +74,9 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
 /* ---------- Header (sticky navy) ---------- */
 .dx-header { position: sticky; top: 0; z-index: 50; }
+/* The sticky element must be the template-part wrapper: .dx-header alone has no room to travel inside its own wrapper. */
+.wp-site-blocks > header.wp-block-template-part { position: sticky; top: var(--wp-admin--admin-bar--height, 0px); z-index: 50; }
+@media (max-width: 1199px) { .wp-site-blocks > header.wp-block-template-part { position: static; } .dx-stickybar { top: var(--wp-admin--admin-bar--height, 0px); } }
 .admin-bar .dx-header { top: 32px; }
 @media (max-width: 782px) { .admin-bar .dx-header { top: 46px; } }
 .dx-header a { text-decoration: none; }
