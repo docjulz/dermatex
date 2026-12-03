@@ -179,3 +179,21 @@ def related_cards(cards):
     return section('soft', p('Keep exploring', 'dx-eyebrow') + h('A little more guidance.') + grp('dx-grid dx-grid--3', ''.join(product(*c) for c in cards)))
 def rcard(path, alt, eyebrow, title, text, href, label='Read more →'):
     return (path, alt, eyebrow, title, text, label, href)
+
+# ---- forms / contact ----
+FORM_ID = 11771
+def shortcode(sc):
+    return f'<!-- wp:shortcode -->\n{sc}\n<!-- /wp:shortcode -->\n'
+def form_block(band, eyebrow, title, intro, side=''):
+    left = grp('dx-stack', p(eyebrow, 'dx-eyebrow') + h(title) + p(intro) + side)
+    right = grp('dx-form dx-stack', shortcode(f'[forminator_form id="{FORM_ID}"]'))
+    return section(band, grp('dx-grid dx-grid--2 dx-split', left + right))
+def info_cards():
+    return section('canvas', grp('dx-contact__info',
+        grp('dx-stack', p('Call the studio', 'dx-eyebrow') + p(f'<a href="{TEL}">(949) 305-2661</a>')) +
+        grp('dx-stack', p('Visit Laguna Hills', 'dx-eyebrow') + p('<a href="https://maps.app.goo.gl/XzdoxBuNySrudMFd7">23201 Mill Creek Dr #225<br>Laguna Hills, CA 92653</a>')) +
+        grp('dx-stack', p('Studio hours', 'dx-eyebrow') + p('Mon–Fri 9:00am–6:00pm<br>Sat 9:00am–5:00pm<br>Sun closed'))))
+def map_block():
+    src = 'https://www.google.com/maps?q=23201+Mill+Creek+Dr+%23225,+Laguna+Hills,+CA+92653&amp;output=embed'
+    html = f'<iframe title="Map of Dermatex Hair Replacement in Laguna Hills" src="{src}" width="100%" height="380" style="border:0;border-radius:16px" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
+    return section('white', p('Find us', 'dx-eyebrow') + h('A private studio in Laguna Hills.') + f'<!-- wp:html -->\n{html}\n<!-- /wp:html -->\n')
