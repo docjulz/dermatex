@@ -13,7 +13,7 @@
 <div class="wp-block-group alignwide">
 <!-- wp:list {"className":"dx-strip__list"} -->
 <ul class="wp-block-list dx-strip__list"><!-- wp:list-item -->
-<li>30+ years serving Orange County</li>
+<li>40+ years serving Orange County</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>Free private consultation</li>

@@ -24,7 +24,7 @@
 <!-- /wp:group -->
 <!-- wp:list {"className":"dx-why"} -->
 <ul class="wp-block-list dx-why"><!-- wp:list-item -->
-<li>30+ years serving Orange County</li>
+<li>40+ years serving Orange County</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>A private studio in Laguna Hills</li>

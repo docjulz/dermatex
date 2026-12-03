@@ -17,7 +17,7 @@
 <p class="dx-eyebrow">01 / Who we are</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">More than 30 years of helping Orange County feel like themselves again.</h2>
+<h2 class="wp-block-heading">More than 40 years of helping Orange County feel like themselves again.</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Dermatex helps men and women with hair loss regain confidence and feel younger, including those experiencing alopecia, cancer treatment or other medical conditions.</p>

@@ -336,7 +336,7 @@ def service_hero():
 
 
 def trust_strip():
-    return grp(grp(ul(['30+ years serving Orange County', 'Free private consultation', 'Client rating: pending verification'], 'dx-strip__list'), '', align='wide'),
+    return grp(grp(ul(['40+ years serving Orange County', 'Free private consultation', 'Client rating: pending verification'], 'dx-strip__list'), '', align='wide'),
                'dx-strip', tag='section', layout=CONSTRAINED)
 
 
