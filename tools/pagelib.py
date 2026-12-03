@@ -70,13 +70,13 @@ def review(text, name, src):
 BOOK = '/consultation/'
 TEL = 'tel:+19493052661'
 
-def hero_block(eyebrow, h1, lede, bgpath):
+def hero_block(eyebrow, h1, lede, bgpath, kind='service'):
     text = (p('[dx_breadcrumb]', 'dx-crumbs') + p(eyebrow, 'dx-eyebrow') +
             f'<!-- wp:heading {{"level":1}} -->\n<h1 class="wp-block-heading">{h1}</h1>\n<!-- /wp:heading -->\n' +
             p(lede, 'dx-lede') +
             btns(btn('Book a Consultation', BOOK, 'is-style-gold') + btn('Call (949) 305-2661', TEL, 'is-style-outline')))
     bg = f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"dx-subhero__bg"}} -->\n<figure class="wp-block-image size-full dx-subhero__bg"><img src="{B}{bgpath}" alt=""/></figure>\n<!-- /wp:image -->\n'
-    return grp('dx-subhero dx-subpage--service', bg + grp('', grp('dx-subhero__text dx-stack', text), align='wide'), tag='section')
+    return grp(f'dx-subhero dx-subpage--{kind}', bg + grp('', grp('dx-subhero__text dx-stack', text), align='wide'), tag='section')
 
 def strip_block(items):
     return grp('dx-strip', grp('', ul(items, 'dx-strip__list'), align='wide'), tag='section')
@@ -143,3 +143,39 @@ WIG = ('2021/09/human-hair-wigs-orange-county.jpg', 'Woman with a natural-lookin
 def card(kind, title, text, href):
     path, alt = kind
     return (path, alt, 'Explore your options', title, text, 'Explore this service →', href)
+
+
+# ---- informational pages ----
+import re
+def slug(t): return re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')
+def hx(text, anchor, lvl=2):
+    a = f'{{"anchor":"{anchor}"}}' if lvl == 2 else f'{{"level":{lvl},"anchor":"{anchor}"}}'
+    return f'<!-- wp:heading {a} -->\n<h{lvl} class="wp-block-heading" id="{anchor}">{text}</h{lvl}>\n<!-- /wp:heading -->\n'
+def info_main(eyebrow, title, paras, toc):
+    main = grp('dx-info-main dx-stack', p('[dx_reading_time]', 'dx-meta-line') + p(eyebrow, 'dx-eyebrow') + h(title) + ''.join(p(x) for x in paras))
+    cta = grp('dx-aside-cta', h('You don’t have to figure it out alone.', 3) + p('Bring your questions to a free, private consultation.') + btns(btn('Book a Consultation', BOOK, 'is-style-gold')))
+    aside = grp('dx-info-aside', grp('dx-tocnav', p('On this page', 'dx-eyebrow') + ul([f'<a href="#{slug(t)}">{t}</a>' for t in toc], 'dx-tocnav__list') + cta))
+    return section('canvas', grp('dx-info-layout', main + aside))
+def takeaways(items):
+    return section('soft', p('The short version', 'dx-eyebrow') + h('Key takeaways') + ul(items, 'dx-bullets'))
+def prose(sections, callout=None):
+    out = ''
+    for i, (t, paras) in enumerate(sections):
+        out += grp('dx-prose__section dx-stack', p(f'0{i+1} / {t}', 'dx-eyebrow') + hx(t, slug(t)) + ''.join(p(x) for x in paras))
+        if callout and i == callout[0]:
+            out += grp('dx-callout', h(callout[1], 3) + p(callout[2]))
+    return section('white', grp('dx-prose dx-prose--sections', out))
+def table(eyebrow, title, intro, head, rows):
+    th = ''.join(f'<th>{x}</th>' for x in head)
+    tb = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+    t = f'<!-- wp:table {{"className":"dx-table"}} -->\n<figure class="wp-block-table dx-table"><table class="has-fixed-layout"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></figure>\n<!-- /wp:table -->\n'
+    return section('canvas', p(eyebrow, 'dx-eyebrow') + h(title) + p(intro) + t + p('Swipe horizontally to compare all columns →', 'dx-swipe-hint'))
+def faq_groups(groups, band='white'):
+    inner = ''
+    for gi, (gt, items) in enumerate(groups):
+        inner += h(gt, 3) + grp('dx-faq', ''.join(faq(q, a, gi == 0 and i == 0) for i, (q, a) in enumerate(items)))
+    return section(band, p('Good questions', 'dx-eyebrow') + h('A little clarity, before we meet.') + inner)
+def related_cards(cards):
+    return section('soft', p('Keep exploring', 'dx-eyebrow') + h('A little more guidance.') + grp('dx-grid dx-grid--3', ''.join(product(*c) for c in cards)))
+def rcard(path, alt, eyebrow, title, text, href, label='Read more →'):
+    return (path, alt, eyebrow, title, text, label, href)
