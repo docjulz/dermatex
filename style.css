@@ -7,7 +7,7 @@ Description: Custom block theme designed and developed by Julian Miller of South
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 0.6.8
+Version: 0.6.9
 License: Proprietary
 Text Domain: dermatex
 */
@@ -508,3 +508,17 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 	.dx-subhero .wp-block-button, .dx-pricing .wp-block-button { width: 100%; }
 	.dx-subhero .wp-block-button__link, .dx-pricing .wp-block-button__link { width: 100%; text-align: center; justify-content: center; }
 }
+
+/* Forminator forms (v0.6.9) */
+.dx-form .forminator-ui.forminator-custom-form .forminator-label { font-weight: 700; font-size: 14px; color: var(--wp--preset--color--ink); }
+.dx-form .forminator-ui.forminator-custom-form .forminator-input,
+.dx-form .forminator-ui.forminator-custom-form .forminator-textarea,
+.dx-form .forminator-ui.forminator-custom-form .forminator-select2 + .forminator-select .selection .select2-selection { min-height: 52px; padding: 12px 16px; border: 1px solid var(--wp--preset--color--grey); border-radius: 12px; background: var(--wp--preset--color--surface); font: inherit; font-size: 16px; color: var(--wp--preset--color--ink); box-shadow: none; }
+.dx-form .forminator-ui.forminator-custom-form .forminator-textarea { min-height: 140px; }
+.dx-form .forminator-ui.forminator-custom-form .forminator-input:focus,
+.dx-form .forminator-ui.forminator-custom-form .forminator-textarea:focus { outline: 2px solid var(--wp--preset--color--primary); outline-offset: 2px; border-color: var(--wp--preset--color--primary); }
+.dx-form .forminator-ui.forminator-custom-form .forminator-button-submit { width: 100%; min-height: 52px; border: 0; border-radius: 12px; background: var(--wp--preset--color--gold); color: var(--wp--preset--color--primary); font: inherit; font-weight: 700; font-size: 16px; cursor: pointer; }
+.dx-form .forminator-ui.forminator-custom-form .forminator-button-submit:hover,
+.dx-form .forminator-ui.forminator-custom-form .forminator-button-submit:focus-visible { background: var(--wp--preset--color--hover); }
+.dx-form .forminator-ui.forminator-custom-form .forminator-error-message { color: var(--wp--preset--color--error); }
+.dx-form .forminator-response-message.forminator-success { border-radius: 12px; }
