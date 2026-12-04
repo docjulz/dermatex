@@ -3,11 +3,11 @@ from pagelib import *
 out = hero_block('About Dermatex', 'About Dermatex Hair Replacement',
                  'A private Laguna Hills studio helping men and women with hair loss feel like themselves again, for more than 40 years.',
                  '2021/10/wp-content.jpg', kind='info')
-out += strip_block(['40+ years serving Orange County', 'Private, one-to-one consultations', 'Non-surgical'])
+out += strip_block(['40+ years serving Orange County', 'Independently owned and operated', 'Private, one-to-one consultations'])
 out += split_block('canvas', 'Who we are', 'More than 40 years of helping Orange County feel like themselves again.',
-                   'Dermatex helps men and women with hair loss regain confidence, including those experiencing alopecia, cancer treatment or other medical conditions. Our non-surgical approach has no recovery time, and your experience is private, personal and one-to-one.',
+                   'Dermatex helps men and women with hair loss regain confidence, including those experiencing alopecia, cancer treatment or other medical conditions. Our non-surgical approach has no recovery time, and your experience is private, personal and one-to-one. Dermatex is independently owned and operated, and not part of a larger chain or network, so every decision is made here, with you in mind.',
                    'What guides us',
-                   ['Private, one-to-one consultations', 'Solutions made around your style, material and color', 'Honest answers about options, care and cost', 'Support long after your first visit'],
+                   ['Independently owned, never part of a chain or network', 'Private, one-to-one consultations', 'Solutions made around your style, material and color', 'Honest answers about options, care and cost', 'Support long after your first visit'],
                    *MEN)
 out += features_block('soft', 'How we work', 'Personal from the first conversation.', [
     ('Private', 'Consultations take place in our Laguna Hills studio or by Zoom, with a specialist, one-to-one.'),
