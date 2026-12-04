@@ -7,7 +7,7 @@ Description: Custom block theme designed and developed by Julian Miller of South
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 0.7.6
+Version: 0.7.7
 License: Proprietary
 Text Domain: dermatex
 */
@@ -562,3 +562,21 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-header .dx-site-title { display: none; }
 @media (min-width: 1280px) { .dx-header .dx-site-title { display: block; } }
 @media (max-width: 1199px) { .dx-header .wp-block-navigation__responsive-container:not(.is-menu-open) { display: none !important; } .dx-header .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex !important; } }
+
+/* Header/footer tweaks (v0.7.7) */
+.dx-header .dx-site-title { display: none !important; }
+.dx-header__cta { align-items: flex-end; }
+.dx-header__cta > * { margin: 0 !important; }
+.dx-header .dx-header__phone { white-space: nowrap; font-size: 15px !important; line-height: 1.2; }
+.dx-header .dx-header__cta .wp-block-button__link { padding: 8px 18px; font-size: 15px; white-space: nowrap; }
+@media (min-width: 1200px) { .dx-header .wp-block-navigation__container { flex-wrap: nowrap; gap: 20px; } .dx-header .wp-block-navigation-item { white-space: nowrap; } }
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container { gap: 0; }
+.dx-header .is-menu-open .wp-block-navigation-item a { padding: 8px 0; min-height: 40px; }
+.dx-header .is-menu-open .wp-block-navigation__submenu-container { padding: 0 0 0 16px; gap: 0; }
+.dx-header .is-menu-open .wp-block-navigation__submenu-container a { font-weight: 500; font-size: 15px; min-height: 36px; padding: 6px 0; }
+@media (min-width: 1000px) { .dx-footer__grid { grid-template-columns: 1.3fr 1.2fr 1.1fr 1.2fr; gap: 40px; } }
+.dx-footer .wp-block-navigation a { padding: 2px 0 !important; line-height: 1.35; }
+.dx-footer__col { gap: 8px; }
+.dx-footer__bottom { gap: 4px 24px; }
+.dx-footer__bottom p { margin: 0; }
+.dx-footer__bottom p a { min-height: 0 !important; }
