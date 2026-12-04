@@ -158,10 +158,10 @@ def info_main(eyebrow, title, paras, toc):
     return section('canvas', grp('dx-info-layout', main + aside))
 def takeaways(items):
     return section('soft', p('The short version', 'dx-eyebrow') + h('Key takeaways') + ul(items, 'dx-bullets'))
-def prose(sections, callout=None):
+def prose(sections, callout=None, numbered=True):
     out = ''
     for i, (t, paras) in enumerate(sections):
-        out += grp('dx-prose__section dx-stack', p(f'0{i+1} / {t}', 'dx-eyebrow') + hx(t, slug(t)) + ''.join(p(x) for x in paras))
+        out += grp('dx-prose__section dx-stack', (p(f'0{i+1} / {t}', 'dx-eyebrow') if numbered else '') + hx(t, slug(t)) + ''.join(p(x) for x in paras))
         if callout and i == callout[0]:
             out += grp('dx-callout', h(callout[1], 3) + p(callout[2]))
     return section('white', grp('dx-prose dx-prose--sections', out))

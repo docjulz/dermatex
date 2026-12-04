@@ -2,7 +2,7 @@ import sys; sys.path.insert(0, '.')
 from pagelib import *
 BG = '2021/10/wp-content.jpg'
 def page(eyebrow, h1, lede, sections):
-    return hero_block(eyebrow, h1, lede, BG, kind='service') + prose(sections)
+    return hero_block(eyebrow, h1, lede, BG, kind='service') + prose(sections, numbered=False)
 
 privacy = page('', 'Privacy Policy', 'How Dermatex Hair Replacement handles your information.', [
  ('Who we are', ['Dermatex Hair Replacement (“Dermatex,” “we,” “us”) is a non-surgical hair replacement studio at 23201 Mill Creek Dr #225, Laguna Hills, CA 92653. This policy explains what information we collect through this website and how we use it.']),

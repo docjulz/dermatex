@@ -536,3 +536,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-gallery-wrap .dx-tile__img img { aspect-ratio: 3 / 2; width: 100%; height: auto; object-fit: contain; }
 .dx-gallery-wrap .dx-tile__img { background: var(--wp--preset--color--soft); }
 .wp-lightbox-overlay img { object-fit: contain; }
+.dx-featured .dx-meta { align-items: center; }
+.dx-featured .dx-meta .dx-eyebrow, .dx-featured .dx-meta .wp-block-post-terms { margin: 0; line-height: 1.5; }
+.dx-featured .wp-block-post-featured-image { margin: 0; }
