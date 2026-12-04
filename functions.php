@@ -190,3 +190,20 @@ add_filter( 'wp_robots', function ( $robots ) {
 	}
 	return $robots;
 } );
+
+/**
+ * Blog posts without a featured image use the "Dermatex Placeholder" image from the Media Library
+ * (cards on the Journal archive, "more articles", search results).
+ */
+add_filter( 'post_thumbnail_id', function ( $thumbnail_id, $post ) {
+	if ( $thumbnail_id || ! $post || 'post' !== get_post_type( $post ) ) {
+		return $thumbnail_id;
+	}
+	$placeholder = get_transient( 'dx_placeholder_id' );
+	if ( false === $placeholder ) {
+		$found       = get_posts( array( 'post_type' => 'attachment', 'name' => 'dermatex-placeholder', 'post_status' => 'inherit', 'numberposts' => 1, 'fields' => 'ids' ) );
+		$placeholder = $found ? (int) $found[0] : 0;
+		set_transient( 'dx_placeholder_id', $placeholder, DAY_IN_SECONDS );
+	}
+	return $placeholder ?: $thumbnail_id;
+}, 10, 2 );
