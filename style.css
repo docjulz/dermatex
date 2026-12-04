@@ -580,3 +580,5 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-footer__bottom { gap: 4px 24px; }
 .dx-footer__bottom p { margin: 0; }
 .dx-footer__bottom p a { min-height: 0 !important; }
+.dx-header .is-menu-open .wp-block-navigation-submenu > .wp-block-navigation__submenu-container { display: none !important; }
+.dx-header .is-menu-open .wp-block-navigation-submenu.dx-open > .wp-block-navigation__submenu-container { display: flex !important; position: static; padding: 0 0 8px 16px; }

@@ -87,3 +87,7 @@
 	<a class="dx-mobile-bar__book" href="/#contact">Book a Consultation</a>
 </nav>
 <!-- /wp:html -->
+
+<!-- wp:html -->
+<script>document.addEventListener('click',function(e){var b=e.target.closest('.dx-header .is-menu-open .wp-block-navigation-submenu > button.wp-block-navigation-item__content, .dx-header .is-menu-open .wp-block-navigation-submenu > .wp-block-navigation__submenu-icon');if(!b)return;e.preventDefault();e.stopPropagation();var li=b.closest('.wp-block-navigation-submenu');li.classList.toggle('dx-open');var t=li.querySelector(':scope > button.wp-block-navigation-item__content');if(t)t.setAttribute('aria-expanded',li.classList.contains('dx-open')?'true':'false');},true);</script>
+<!-- /wp:html -->
