@@ -8,6 +8,6 @@ out += section('soft', '<!-- wp:dermatex/stories-gallery /-->\n')
 out += videos_block('soft', [('Pr9FQYiea8U', 'Anna’s testimonial for Dermatex'), ('GEDwGAkejqU', 'Ron Stark at Dermatex, men’s hair loss solutions')], 'Hear it from our clients.')
 out += section('white', grp('dx-stack', p('Read what clients say', 'dx-eyebrow') + h('More voices from our clients.') +
     p('See what Dermatex clients say about their consultations and their results.') +
-    btns(btn('Read client reviews', '/journal/reviews/', 'is-style-gold'))))
+    btns(btn('Read client reviews', '/reviews/', 'is-style-gold'))))
 out += sticky_block()
 open(sys.argv[1], 'w').write(out)

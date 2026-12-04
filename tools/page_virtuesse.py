@@ -24,7 +24,7 @@ out += steps_block('white', [
 out += videos_block('canvas', [('a3qHOvvYmw0', 'Virtuesse and Virtual Reality hair at Dermatex'), ('Pr9FQYiea8U', 'Anna’s testimonial')], 'Hear it from us and our clients.')
 res = grp('dx-grid dx-grid--2',
           grp('dx-card dx-resultcard', compare('2026/12/monique-before.jpg', '2026/12/monique-after.jpg', 'Monique', 11744, 11745) + h('Monique', 3) + p('Women’s hair replacement · Laguna Hills')) +
-          grp('dx-stack', h('Real results, real stories.', 3) + p('See more before and after photos and read what clients have to say.') + p('<a href="/journal/stories/">See client stories →</a>')))
+          grp('dx-stack', h('Real results, real stories.', 3) + p('See more before and after photos and read what clients have to say.') + p('<a href="/stories/">See client stories →</a>')))
 out += section('white', p('Real people', 'dx-eyebrow') + h('See the difference for yourself.') + res + p('Photos of Dermatex clients. Individual results vary.', 'dx-note'))
 out += expect_block([
     ('Appointment length', 'Your consultation takes about one hour, in studio or by Zoom.'),

@@ -13,6 +13,6 @@ out += section('canvas', p('Client voices', 'dx-eyebrow') + h('A more personal k
 out += videos_block('soft', [('FWbzqzbKSdo', 'Dermatex Hair Orange County: five-star review'), ('aCmJeDX5fxQ', 'Top reviews for Dermatex Hair Orange County')], 'Hear it in their words.')
 out += section('white', grp('dx-stack', p('See the results', 'dx-eyebrow') + h('Real clients, real photos.') +
     p('Browse before-and-after photos and stories from men and women we have worked with.') +
-    btns(btn('See client stories', '/journal/stories/', 'is-style-gold'))))
+    btns(btn('See client stories', '/stories/', 'is-style-gold'))))
 out += sticky_block()
 open(sys.argv[1], 'w').write(out)

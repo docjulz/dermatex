@@ -140,13 +140,13 @@ cards = grp('dx-grid dx-grid--2',
             grp('dx-card dx-resultcard', compare('2026/12/spencer-before.jpg', '2026/12/spencer-after.jpg', 'Spencer', 11742, 11743) + h('Spencer', 3) + p('Non-surgical hair replacement · Laguna Hills')) +
             grp('dx-card dx-resultcard', compare('2026/12/shane-before.jpg', '2026/12/shane-after.jpg', 'Shane', 11747, 11748) + h('Shane', 3) + p('Non-surgical hair replacement · Laguna Hills')))
 out += section('canvas', p('Real people', 'dx-eyebrow') + h('See the difference for yourself.') + cards +
-               p('Photos of Dermatex clients. Individual results vary.', 'dx-note') + p('<a href="/journal/stories/">See more client stories →</a>'))
+               p('Photos of Dermatex clients. Individual results vary.', 'dx-note') + p('<a href="/stories/">See more client stories →</a>'))
 
 # 11 cost
 pricing = grp('dx-grid dx-grid--2 dx-pricing',
               grp('dx-pricecard dx-stack', h('Priced to your plan', 3) + p('Every system is custom-made, so cost depends on your plan. We’ll go over it with you at your consultation, including ongoing maintenance.')) +
               grp('dx-stack', h('Understand the whole picture.', 3) + p('We’ll explain the available choices so you can make an informed decision, with no pressure.') +
-                  btns(btn('Book a consultation for a personal quote', BOOK, 'is-style-gold')) + p('<a href="/how-it-works/cost-and-maintenance/">Read about cost and maintenance →</a>')))
+                  btns(btn('Book a consultation for a personal quote', BOOK, 'is-style-gold')) + p('<a href="/how-it-works/">Read about cost and maintenance →</a>')))
 out += section('soft', p('Investment &amp; maintenance', 'dx-eyebrow') + h('A clear conversation about cost.') + pricing)
 
 # 12 reviews
@@ -154,7 +154,7 @@ revs = grp('dx-grid dx-grid--3',
            review('Felt at ease, with an honest opinion and no pressure to buy.', 'Phil S.', 'Yelp review') +
            review('Friendly staff and great service. Would recommend to anyone dealing with hair loss.', 'Felisha S.', 'Yelp review') +
            review('Chose Dermatex for the professional staff, no pressure and a reasonable price.', 'Gayley L.', 'Yelp review'))
-out += section('canvas', p('Client voices', 'dx-eyebrow') + h('A more personal kind of care.') + revs + p('<a href="/journal/reviews/">Read more reviews →</a>'))
+out += section('canvas', p('Client voices', 'dx-eyebrow') + h('A more personal kind of care.') + revs + p('<a href="/reviews/">Read more reviews →</a>'))
 
 # 13 faq
 faqs = grp('dx-faq',

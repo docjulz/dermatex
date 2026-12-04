@@ -121,7 +121,7 @@ def cost_block(text):
     pricing = grp('dx-grid dx-grid--2 dx-pricing',
                   grp('dx-pricecard dx-stack', h('Priced to your plan', 3) + p(text)) +
                   grp('dx-stack', h('Understand the whole picture.', 3) + p('We’ll explain the available choices so you can make an informed decision, with no pressure.') +
-                      btns(btn('Book a consultation for a personal quote', BOOK, 'is-style-gold')) + p('<a href="/how-it-works/cost-and-maintenance/">Read about cost and maintenance →</a>')))
+                      btns(btn('Book a consultation for a personal quote', BOOK, 'is-style-gold')) + p('<a href="/how-it-works/">Read about cost and maintenance →</a>')))
     return section('soft', p('Investment &amp; maintenance', 'dx-eyebrow') + h('A clear conversation about cost.') + pricing)
 
 def faq_block(items):
@@ -134,7 +134,7 @@ def related_block(cards):
 
 def reviews_block(revs_):
     r = grp('dx-grid dx-grid--3', ''.join(review(*x) for x in revs_))
-    return section('canvas', p('Client voices', 'dx-eyebrow') + h('A more personal kind of care.') + r + p('<a href="/journal/reviews/">Read more reviews →</a>'))
+    return section('canvas', p('Client voices', 'dx-eyebrow') + h('A more personal kind of care.') + r + p('<a href="/reviews/">Read more reviews →</a>'))
 
 MEN = ('2022/02/virtual-reality-mens-hair-replacement-orange-county-california.jpg', 'Man with a natural-looking hairline')
 WOMEN = ('2024/05/womens-hair-extensions-laguna-hills.jpg', 'Woman with long natural hair')
