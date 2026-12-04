@@ -7,7 +7,7 @@ Description: Custom block theme designed and developed by Julian Miller of South
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.0
-Version: 0.7.5
+Version: 0.7.6
 License: Proprietary
 Text Domain: dermatex
 */
@@ -539,3 +539,16 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-featured .dx-meta { align-items: center; }
 .dx-featured .dx-meta .dx-eyebrow, .dx-featured .dx-meta .wp-block-post-terms { margin: 0; line-height: 1.5; }
 .dx-featured .wp-block-post-featured-image { margin: 0; }
+
+/* Footer (v0.7.6) */
+.dx-footer__grid { display: grid; gap: 40px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .dx-footer__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .dx-footer__grid { grid-template-columns: 1.3fr 1fr 1.1fr 1.2fr; gap: 48px; } }
+.dx-footer__col { display: flex; flex-direction: column; gap: 12px; }
+.dx-footer__col > * { margin: 0 !important; }
+.dx-footer__title { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--wp--preset--color--gold); }
+.dx-footer .wp-block-navigation a { text-decoration: none; min-height: 36px; }
+.dx-footer .wp-block-navigation a:hover, .dx-footer__col a:hover { text-decoration: underline; }
+.dx-footer__col p a { min-height: 0; }
+.dx-footer__bottom p a { min-height: 44px; }
+.dx-footer .wp-block-site-logo img { height: auto; }
