@@ -76,6 +76,8 @@ add_action( 'init', function () {
 	}
 } );
 
+require_once DERMATEX_DIR . '/inc/stories.php';
+
 /**
  * Pattern categories.
  */

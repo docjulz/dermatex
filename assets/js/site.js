@@ -226,7 +226,7 @@
 	/* ---------- Media: category filter chips + "Load more" for .dx-gallery ---------- */
 	function initGallery( root ) {
 		var tiles = Array.prototype.slice.call( root.querySelectorAll( '.dx-tile' ) );
-		if ( ! tiles.length ) { return; }
+		if ( ! tiles.length || root.classList.contains( 'dx-gallery--static' ) ) { return; }
 		var parent = root.parentNode;
 		var status = parent.querySelector( '.dx-gallery-status' );
 		var more   = parent.querySelector( '.dx-load-more' );
@@ -235,8 +235,8 @@
 		var per = m ? parseInt( m[ 1 ], 10 ) : 6;
 		var shown = per;
 		var current = 'all';
-		var labels = { men: 'Men', women: 'Women', smp: 'SMP', 'hair-systems': 'Hair Systems', extensions: 'Extensions' };
-		var order = [ 'men', 'women', 'smp', 'hair-systems', 'extensions' ];
+		var labels = { men: 'Men', women: 'Women', smp: 'SMP', 'scalp-micropigmentation': 'SMP', 'hair-systems': 'Hair Systems', extensions: 'Extensions', medical: 'Medical', 'hair-additions': 'Hair Additions' };
+		var order = [ 'men', 'women', 'hair-systems', 'scalp-micropigmentation', 'smp', 'medical', 'hair-additions', 'extensions' ];
 		var cats = [];
 		tiles.forEach( function ( t ) {
 			t.className.split( /\s+/ ).forEach( function ( c ) {
