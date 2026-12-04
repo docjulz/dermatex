@@ -27,7 +27,7 @@ add_action( 'init', function () {
 		'menu_position'   => 21,
 		'has_archive'     => false,
 		'rewrite'         => array( 'slug' => 'stories', 'with_front' => false ),
-		'supports'        => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions', 'page-attributes' ),
+		'supports'        => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions', 'page-attributes', 'custom-fields' ),
 	) );
 
 	$tax = array( 'public' => false, 'show_ui' => true, 'show_in_rest' => true, 'show_admin_column' => true, 'hierarchical' => true, 'rewrite' => false );
@@ -138,3 +138,8 @@ add_action( 'template_redirect', function () {
 		}
 	}
 } );
+
+/** Fields are edited in the Client story details box; hide WordPress's raw Custom Fields box. */
+add_action( 'add_meta_boxes', function () {
+	remove_meta_box( 'postcustom', 'dx_story', 'normal' );
+}, 20 );
