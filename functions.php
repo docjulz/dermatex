@@ -178,3 +178,15 @@ add_action( 'save_post_page', 'dermatex_assign_subpage_template', 20, 2 );
 add_action( 'rest_after_insert_page', function ( $post ) {
 	dermatex_assign_subpage_template( $post->ID, $post );
 } );
+
+/**
+ * Keep the Thank You page out of search results (conversion tracking only).
+ */
+add_filter( 'wp_robots', function ( $robots ) {
+	if ( is_page( 'thank-you' ) ) {
+		$robots['noindex']  = true;
+		$robots['nofollow'] = true;
+		unset( $robots['follow'], $robots['index'] );
+	}
+	return $robots;
+} );
