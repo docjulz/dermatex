@@ -4,7 +4,7 @@ BG = '2021/10/wp-content.jpg'
 def page(eyebrow, h1, lede, sections):
     return hero_block(eyebrow, h1, lede, BG, kind='service') + prose(sections)
 
-privacy = page('Legal', 'Privacy Policy', 'How Dermatex Hair Replacement handles your information.', [
+privacy = page('', 'Privacy Policy', 'How Dermatex Hair Replacement handles your information.', [
  ('Who we are', ['Dermatex Hair Replacement (“Dermatex,” “we,” “us”) is a non-surgical hair replacement studio at 23201 Mill Creek Dr #225, Laguna Hills, CA 92653. This policy explains what information we collect through this website and how we use it.']),
  ('Information we collect', ['Information you give us. When you contact us, request a consultation or book an appointment, we collect the details you provide, such as your name, email address, phone number and message.',
    'Information collected automatically. Like most websites, we and our service providers may collect technical information such as your IP address, browser type, device and the pages you visit, using cookies and similar technologies.']),
@@ -16,7 +16,7 @@ privacy = page('Legal', 'Privacy Policy', 'How Dermatex Hair Replacement handles
  ('Changes to this policy', ['We may update this policy from time to time. The date of the latest update will appear on this page.']),
  ('Contact us', ['Questions about this policy? Call (949) 305-2661 or visit us at 23201 Mill Creek Dr #225, Laguna Hills, CA 92653.'])])
 
-access = page('Accessibility', 'Accessibility Statement', 'We want everyone to be able to use this website.', [
+access = page('', 'Accessibility Statement', 'We want everyone to be able to use this website.', [
  ('Our commitment', ['Dermatex Hair Replacement is committed to making this website usable for everyone, including people with disabilities. We aim to follow the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA.']),
  ('What we do', ['We design with readable type and strong color contrast, support keyboard navigation, provide text alternatives for images, label form fields, and make our pages work on phones, tablets and desktops.']),
  ('Known limitations', ['Some content, such as embedded videos and maps from other providers, is outside our direct control. If you find something hard to use, please tell us.']),

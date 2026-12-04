@@ -71,7 +71,7 @@ BOOK = '/consultation/'
 TEL = 'tel:+19493052661'
 
 def hero_block(eyebrow, h1, lede, bgpath, kind='service'):
-    text = (p('[dx_breadcrumb]', 'dx-crumbs') + p(eyebrow, 'dx-eyebrow') +
+    text = (p('[dx_breadcrumb]', 'dx-crumbs') + (p(eyebrow, 'dx-eyebrow') if eyebrow else '') +
             f'<!-- wp:heading {{"level":1}} -->\n<h1 class="wp-block-heading">{h1}</h1>\n<!-- /wp:heading -->\n' +
             p(lede, 'dx-lede') +
             btns(btn('Book a Consultation', BOOK, 'is-style-gold') + btn('Call (949) 305-2661', TEL, 'is-style-outline')))
