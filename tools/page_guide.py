@@ -46,7 +46,7 @@ out += faq_block([
     ('Does insurance cover a hair transplant?', 'Most insurance plans do not cover it.'),
     ('Is non-surgical hair replacement permanent?', 'It is a cosmetic solution that is maintained with regular visits, not a one-time procedure. Your specialist will explain what to expect.'),
     ('Do I need to see a doctor first?', 'If your hair loss is sudden, patchy or unexplained, or your scalp is painful or irritated, see a doctor first.')])
-out += p('<strong>Sources:</strong> American Academy of Dermatology (aad.org); Cleveland Clinic; Mayo Clinic; WebMD, &ldquo;Hair Transplants: What to Expect&rdquo;; Healthline, &ldquo;Is a hair transplant permanent?&rdquo;; True, R.H., &ldquo;Is Every Patient of Hair Loss a Candidate for Hair Transplant?&rdquo; (2021).', 'dx-note')
+out += section('canvas', grp('dx-footnotes', p('<strong>Sources:</strong> American Academy of Dermatology (aad.org); Cleveland Clinic; Mayo Clinic; WebMD, &ldquo;Hair Transplants: What to Expect&rdquo;; Healthline, &ldquo;Is a hair transplant permanent?&rdquo;; True, R.H., &ldquo;Is Every Patient of Hair Loss a Candidate for Hair Transplant?&rdquo; (2021).', 'dx-note')))
 out += related_cards([
     rcard(MEN[0], MEN[1], 'Men', 'Men’s Hair Replacement', 'Custom systems made with natural human hair.', '/services/mens-hair-replacement/', 'Explore men’s options →'),
     rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
