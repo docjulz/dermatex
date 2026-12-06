@@ -175,6 +175,15 @@ def faq_groups(groups, band='white'):
     for gi, (gt, items) in enumerate(groups):
         inner += h(gt, 3) + grp('dx-faq', ''.join(faq(q, a, gi == 0 and i == 0) for i, (q, a) in enumerate(items)))
     return section(band, p('Good questions', 'dx-eyebrow') + h('A little clarity, before we meet.') + inner)
+
+def download_band(href, kind, title, text, meta):
+    """kind: 'compact' (light strip under the takeaways) or 'full' (navy band)."""
+    a = f'<a class="wp-block-button__link wp-element-button" href="{href}" target="_blank" rel="noopener">Download the guide (PDF)</a>'
+    b = f'<!-- wp:buttons -->\n<div class="wp-block-buttons"><!-- wp:button {{"className":"is-style-gold"}} -->\n<div class="wp-block-button is-style-gold">{a}</div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n'
+    if kind == 'compact':
+        return section('canvas', grp('dx-download dx-download--compact', grp('dx-download__text', p(f'<strong>{title}</strong> {text}')) + grp('dx-download__action', b + p(meta, 'dx-note'))))
+    return section('navy', grp('dx-download dx-stack', p('Take it with you', 'dx-eyebrow') + h(title) + p(text) + b + p(meta, 'dx-note')))
+
 def related_cards(cards):
     return section('soft', p('Keep exploring', 'dx-eyebrow') + h('A little more guidance.') + grp('dx-grid dx-grid--3', ''.join(product(*c) for c in cards)))
 def rcard(path, alt, eyebrow, title, text, href, label='Read more →'):

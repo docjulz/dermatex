@@ -12,6 +12,7 @@ out += takeaways(['A transplant is a surgical procedure that takes about 4 to 8 
                   'Surgery depends on healthy donor hair and a stable pattern of loss, so not everyone is a candidate.',
                   'A transplant generally costs $4,000 to $15,000 and most insurance plans do not cover it.',
                   'Dermatex has served Orange County since 1986. Your first consultation is free and private.'])
+out += download_band('/wp-content/uploads/2026/12/Dermatex-Guide-Surgical-vs-Nonsurgical-Hair-Replacement.pdf', 'compact', 'Prefer to read it later?', 'Download this guide as a PDF to print or share.', '4 pages · Free, no sign-up')
 out += prose([
     ('What surgical means', ['A hair transplant moves healthy hairs from a donor area, usually the back and sides of the scalp, to the areas that are thinning. Surgeons use one of two methods: removing a strip of scalp, or taking individual grafts one at a time.',
                              'Depending on the size of the area, the procedure takes about 4 to 8 hours. The transplanted hair typically sheds in the first weeks, then regrows, and full results can take 6 to 12 months. Some people need more than one procedure over time, and a transplant is generally used when other treatments have not worked.']),
@@ -40,6 +41,7 @@ out += table('Side by side', 'Hair transplant vs. non-surgical hair replacement.
               ['Who it suits', 'Stable pattern loss with enough healthy donor hair', 'A wide range of hair loss, including moderate, severe or progressing loss'],
               ['Cost', 'Generally $4,000 to $15,000; most insurance does not cover it', 'Depends on the option and plan; explained at your free consultation'],
               ['Ongoing care', 'Little once healed, though more procedures may be needed if loss continues', 'Regular visits to keep it fitting and looking natural']])
+out += download_band('/wp-content/uploads/2026/12/Dermatex-Guide-Surgical-vs-Nonsurgical-Hair-Replacement.pdf', 'full', 'Download the guide as a PDF', 'The side-by-side comparison, the questions to ask and the sources, in a clean four-page guide you can print or share.', '4 pages · Free, no sign-up')
 out += faq_block([
     ('Is non-surgical better than a hair transplant?', 'It depends on you. For many people with moderate to severe or progressing hair loss, non-surgical is the more predictable, flexible choice with no surgery or recovery. Your specialist will tell you honestly what fits.'),
     ('How long does a transplant take to show results?', 'New growth usually begins a few months after surgery, and healing and full results can take 6 to 12 months.'),

@@ -595,3 +595,11 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-header .is-menu-open .wp-block-navigation-submenu > .wp-block-navigation__submenu-icon { display: inline-flex !important; position: static; margin-left: 6px; width: auto; height: auto; align-items: center; transition: transform .2s; }
 .dx-header .is-menu-open .wp-block-navigation-submenu > .wp-block-navigation__submenu-icon svg { transform: none !important; stroke: currentColor; }
 .dx-header .is-menu-open .wp-block-navigation-submenu.dx-open > .wp-block-navigation__submenu-icon { transform: rotate(180deg) !important; }
+
+/* Download band (PDF guides) */
+.dx-download--compact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 20px 24px; border: 1px solid var(--wp--preset--color--silver); border-radius: 8px; background: var(--wp--preset--color--surface); }
+.dx-download--compact p { margin: 0; }
+.dx-download__action { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.dx-download__action .wp-block-buttons { margin: 0; }
+.dx-section.is-style-band-canvas:has(.dx-download--compact) { padding-block: 24px; }
+.is-style-band-navy .dx-download .dx-note { opacity: .8; }
