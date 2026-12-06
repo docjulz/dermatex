@@ -4,7 +4,7 @@ ASOF = 'December 6, 2026'
 out = hero_block('', 'Dermatex vs. HairClub',
                  'A fair, side-by-side guide to choosing a hair replacement provider in Orange County, and the questions to ask any of them.',
                  '2021/10/wp-content.jpg', kind='info')
-toc = ['At a glance', 'About HairClub', 'About Dermatex', 'Side by side', 'Who may prefer which', 'Questions to ask any provider']
+toc = ['Why people choose Dermatex', 'About HairClub', 'Side by side', 'Who may prefer which', 'Questions to ask any provider']
 out += info_main('Comparison guide', 'Two different ways to get help with hair loss.',
                  ['HairClub is a national company with more than 100 centers. Dermatex is an independent, private studio in Laguna Hills that has served Orange County since 1986. Both offer a free consultation, and both can help you understand your options.',
                   'This guide compares them on facts that can be checked, so you can decide what fits you. Information about HairClub comes from its public website as of ' + ASOF + '.'], toc)
@@ -13,12 +13,14 @@ out += takeaways(['HairClub offers a wide range, including medical regrowth prog
                   'HairClub publishes starting prices. Dermatex explains cost at your free consultation.',
                   'Whichever you choose, ask about contract terms, ownership of your system, visit schedule and first-year cost before you commit.'])
 out += prose([
+    ('Why people choose Dermatex', ['A studio, not a chain. Dermatex is independently owned and operated, with one private studio in Laguna Hills. There is no larger network behind it, so the people who greet you are the people who work with you.',
+                        'A story that began in 1986. For more than 40 years, Dermatex has helped men and women across Orange County feel like themselves again, one private conversation at a time.',
+                        'It starts with you. Your free consultation is one-on-one, about an hour, in the studio or by Zoom. We listen first, then design a custom, non-surgical solution matched to your hair, your style and your life.',
+                        'Rated 4.9 on Google from 146 reviews (as of ' + ASOF + ').',
+                        'Clients tell it best. Spencer wore hats to cover his receding hairline, and today he no longer wears one. <a href="/stories/spencer/">Read Spencer’s story →</a> You can also <a href="/stories/">meet more Dermatex clients →</a>']),
     ('About HairClub', ['HairClub says it has been in business since 1976, has served more than 500,000 clients, and operates more than 100 in-person centers across the U.S., Canada and Puerto Rico.',
                         'Its services include a prevention and regrowth program, Xtrands+ non-surgical hair replacement, scalp micropigmentation, laser therapy devices for home use, and hair transplants through affiliated Bosley Medical Group physicians.',
                         'A consultation is free and in person with a hair loss specialist and includes a scalp and hair analysis, followed by a personalized plan.']),
-    ('About Dermatex', ['Dermatex has served Orange County since 1986, and is independently owned and operated, not part of any larger network or chain.',
-                        'Everything happens in one private studio in Laguna Hills. Your free consultation is one-on-one, about an hour, in the studio or by Zoom.',
-                        'Dermatex creates custom, non-surgical solutions for men and women: hair systems, additions, extensions, medical, chemo and alopecia wigs, and scalp micropigmentation. There is no surgery, no incision and no recovery period.']),
     ('Who may prefer which', ['HairClub may suit someone who wants medical regrowth programs, prescription options or a hair transplant, or who values a large national network of centers.',
                               'Dermatex may suit someone who wants a private, personal experience with a long-established local studio, and a custom non-surgical solution fitted and maintained by the same team.',
                               'Neither is right for everyone. If your hair loss is sudden or unexplained, see a doctor first.']),
@@ -29,19 +31,17 @@ out += prose([
                                        'Who will work with me, and will it be the same person each time?',
                                        'Can I see examples and speak with a client?'])],
     callout=(0, 'Compare in person', 'The best comparison is a free consultation at each. Bring this list of questions and compare the answers side by side.'))
-out += table('Side by side', 'Dermatex vs. HairClub.', 'HairClub details are from its public website as of ' + ASOF + '. Check with each provider for current information.',
+out += table('Side by side', 'Dermatex vs. HairClub.', 'HairClub details are from its public website, and ratings are from Google, as of ' + ASOF + '. Check with each provider for current information.',
              ['', 'Dermatex', 'HairClub'],
-             [['In business', 'Serving Orange County since 1986', 'Since 1976; 500,000+ clients (per HairClub)'],
-              ['Ownership', 'Independently owned and operated', 'National company'],
+             [['Ownership', 'Independently owned and operated', 'National company'],
               ['Locations', 'One private studio in Laguna Hills', '100+ centers in the U.S., Canada and Puerto Rico'],
-              ['Non-surgical hair replacement', 'Custom hair systems, additions, extensions and wigs', 'Xtrands+ custom hair system'],
               ['Surgical options', 'No surgery; non-surgical only', 'Hair transplants through affiliated Bosley Medical Group physicians'],
-              ['Other services', 'Scalp micropigmentation; medical, chemo and alopecia wigs', 'Prevention and regrowth program; scalp micropigmentation; home laser devices'],
               ['Consultation', 'Free, private, one-on-one, about one hour; studio or Zoom', 'Free, in person, with scalp and hair analysis and a personalized plan'],
+              ['Google rating', '4.9 from 146 reviews', '4.4 from 60 reviews (Orange, CA center)'],
               ['Published pricing', 'Not published; explained at your consultation', 'Starting prices listed: $349/month (prevention and regrowth), $400/month (Xtrands+); SMP typically $399 per session, three or more sessions'],
               ['Contract and cancellation', 'Ask at your consultation', 'Ask at your consultation']])
 out += p('<strong>Note:</strong> Dermatex is independent and is not affiliated with HairClub or Bosley. HairClub and other names are trademarks of their owners and are used here only to identify them. HairClub information was taken from its public website on ' + ASOF + ' and may have changed. Dermatex does not offer hair transplants.', 'dx-note')
-out += p('<strong>Sources:</strong> HairClub, hairclub.com (landing page and Xtrands+ pages), accessed ' + ASOF + '. Dermatex information is from Dermatex.', 'dx-note')
+out += p('<strong>Sources:</strong> HairClub, hairclub.com (landing page and Xtrands+ pages); Google ratings for Dermatex Hair Replacement Center (Laguna Hills) and HairClub (431 S Batavia St, Orange, CA). All accessed ' + ASOF + '. Dermatex information is from Dermatex.', 'dx-note')
 out += faq_block([
     ('Is Dermatex affiliated with HairClub?', 'No. Dermatex is independently owned and operated and is not part of HairClub or any larger network or chain.'),
     ('Does Dermatex offer hair transplants?', 'No. Dermatex offers non-surgical solutions. If surgery is a better fit for you, we will say so.'),
