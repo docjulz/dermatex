@@ -418,6 +418,9 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-table thead th { background: var(--wp--preset--color--primary); color: var(--wp--preset--color--surface); font-weight: 700; }
 .dx-table tbody td { border-top: 1px solid color-mix(in srgb, var(--wp--preset--color--grey) 40%, transparent); }
 .dx-table tbody tr:first-child td { border-top: 0; }
+.dx-table--zebra tbody td { border-top: 0; }
+.dx-table--zebra tbody tr:nth-child(odd) td { background: var(--wp--preset--color--surface); }
+.dx-table--zebra tbody tr:nth-child(even) td { background: var(--wp--preset--color--soft); }
 .dx-swipe-hint { display: none; font-size: 14px; color: var(--wp--preset--color--muted); margin: 0; }
 @media (max-width: 767px) { .dx-swipe-hint { display: block; } }
 

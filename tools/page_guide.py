@@ -52,4 +52,8 @@ out += related_cards([
     rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
     rcard(SMP[0], SMP[1], 'Cosmetic', 'Scalp Micropigmentation', 'A cosmetic option for the look of closely cropped hair.', '/services/scalp-micropigmentation/', 'Explore SMP →')])
 out += contact_block()
+import re
+# no eyebrows above headings (client preference); keep non-heading labels like "On this page"
+out = re.sub(r'<!-- wp:paragraph \{"className":"dx-eyebrow"\} -->\n<p class="dx-eyebrow">[^<]*</p>\n<!-- /wp:paragraph -->\n(?=<!-- wp:heading)', '', out)
+out = out.replace('{"className":"dx-table"}', '{"className":"dx-table dx-table--zebra"}').replace('class="wp-block-table dx-table"', 'class="wp-block-table dx-table dx-table--zebra"')
 open(sys.argv[1], 'w').write(out)
