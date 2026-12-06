@@ -4,7 +4,7 @@ ASOF = 'December 6, 2026'
 out = hero_block('', 'Dermatex vs. HairClub',
                  'A fair, side-by-side guide to choosing a hair replacement provider in Orange County, and the questions to ask any of them.',
                  '2021/10/wp-content.jpg', kind='info')
-toc = ['Why people choose Dermatex', 'About HairClub', 'Side by side', 'Who may prefer which', 'Questions to ask any provider']
+toc = ['Why people choose Dermatex', 'For women', 'About HairClub', 'Side by side', 'Who may prefer which', 'Questions to ask any provider']
 out += info_main('Comparison guide', 'Two different ways to get help with hair loss.',
                  ['HairClub is a national company with more than 100 centers. Dermatex is an independent, private studio in Laguna Hills that has served Orange County since 1986. Both offer a free consultation, and both can help you understand your options.',
                   'This guide compares them on facts that can be checked, so you can decide what fits you. Information about HairClub comes from its public website as of ' + ASOF + '.'], toc)
@@ -18,6 +18,10 @@ out += prose([
                         'It starts with you. Your free consultation is one-on-one, about an hour, in the studio or by Zoom. We listen first, then design a custom, non-surgical solution matched to your hair, your style and your life.',
                         'Rated 4.9 on Google from 146 reviews (as of ' + ASOF + ').',
                         'Clients tell it best. Spencer wore hats to cover his receding hairline, and today he no longer wears one. <a href="/stories/spencer/">Read Spencer’s story →</a> You can also <a href="/stories/">meet more Dermatex clients →</a>']),
+    ('For women', ['Hair loss in women often looks different from men’s. Female pattern baldness is usually a diffuse thinning across the whole scalp, so the back and sides, which supply donor hair in a transplant, are often affected too.<sup>1,2</sup>',
+                   'Because of that, Cleveland Clinic says a very small percentage of women are good candidates for a hair transplant.<sup>1</sup> A non-surgical solution does not rely on donor hair, so it can suit women whose thinning is spread across the scalp, and women facing medical hair loss.',
+                   'At Dermatex, women are welcome to a free, private, one-on-one consultation. We design custom solutions for women, including hair systems, additions, extensions, and medical, chemo and alopecia wigs. <a href="/services/womens-hair-replacement/">Explore women’s options →</a>',
+                   '“The more hair I lost, the more self-conscious I became.” Sara, Dermatex client. <a href="/stories/">Meet more Dermatex clients →</a>']),
     ('About HairClub', ['HairClub says it has been in business since 1976, has served more than 500,000 clients, and operates more than 100 in-person centers across the U.S., Canada and Puerto Rico.',
                         'Its services include a prevention and regrowth program, Xtrands+ non-surgical hair replacement, scalp micropigmentation, laser therapy devices for home use, and hair transplants through affiliated Bosley Medical Group physicians.',
                         'A consultation is free and in person with a hair loss specialist and includes a scalp and hair analysis, followed by a personalized plan.']),
@@ -41,7 +45,7 @@ out += table('Side by side', 'Dermatex vs. HairClub.', 'HairClub details are fro
               ['Published pricing', 'Not published; explained at your consultation', 'Starting prices listed: $349/month (prevention and regrowth), $400/month (Xtrands+); SMP typically $399 per session, three or more sessions'],
               ['Contract and cancellation', 'Ask at your consultation', 'Ask at your consultation']])
 out += p('<strong>Note:</strong> Dermatex is independent and is not affiliated with HairClub or Bosley. HairClub and other names are trademarks of their owners and are used here only to identify them. HairClub information was taken from its public website on ' + ASOF + ' and may have changed. Dermatex does not offer hair transplants.', 'dx-note')
-out += p('<strong>Sources:</strong> HairClub, hairclub.com (landing page and Xtrands+ pages); Google ratings for Dermatex Hair Replacement Center (Laguna Hills) and HairClub (431 S Batavia St, Orange, CA). All accessed ' + ASOF + '. Dermatex information is from Dermatex.', 'dx-note')
+out += p('<strong>Sources:</strong> (1) Cleveland Clinic, <a href="https://my.clevelandclinic.org/cosmetic-plastic-surgery/procedures/hair-loss/hair-replacement-surgery-transplant.aspx">Hair Replacement Surgery/Hair Transplant</a>. (2) WebMD, <a href="https://www.webmd.com/a-to-z-guides/women-hair-restoration">Women and Hair Restoration</a>. HairClub, hairclub.com (landing page and Xtrands+ pages); Google ratings for Dermatex Hair Replacement Center (Laguna Hills) and HairClub (431 S Batavia St, Orange, CA). All accessed ' + ASOF + '. Dermatex information is from Dermatex.', 'dx-note')
 out += faq_block([
     ('Is Dermatex affiliated with HairClub?', 'No. Dermatex is independently owned and operated and is not part of HairClub or any larger network or chain.'),
     ('Does Dermatex offer hair transplants?', 'No. Dermatex offers non-surgical solutions. If surgery is a better fit for you, we will say so.'),
