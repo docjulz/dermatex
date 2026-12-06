@@ -1,0 +1,58 @@
+import sys, re; sys.path.insert(0, '.')
+from pagelib import *
+ASOF = 'December 6, 2026'
+out = hero_block('', 'Dermatex vs. HairClub',
+                 'A fair, side-by-side guide to choosing a hair replacement provider in Orange County, and the questions to ask any of them.',
+                 '2021/10/wp-content.jpg', kind='info')
+toc = ['At a glance', 'About HairClub', 'About Dermatex', 'Side by side', 'Who may prefer which', 'Questions to ask any provider']
+out += info_main('Comparison guide', 'Two different ways to get help with hair loss.',
+                 ['HairClub is a national company with more than 100 centers. Dermatex is an independent, private studio in Laguna Hills that has served Orange County since 1986. Both offer a free consultation, and both can help you understand your options.',
+                  'This guide compares them on facts that can be checked, so you can decide what fits you. Information about HairClub comes from its public website as of ' + ASOF + '.'], toc)
+out += takeaways(['HairClub offers a wide range, including medical regrowth programs and hair transplants through affiliated physicians. Dermatex focuses on custom, non-surgical hair replacement.',
+                  'Dermatex is independently owned and operated, with one private studio in Laguna Hills and one-on-one consultations.',
+                  'HairClub publishes starting prices. Dermatex explains cost at your free consultation.',
+                  'Whichever you choose, ask about contract terms, ownership of your system, visit schedule and first-year cost before you commit.'])
+out += prose([
+    ('About HairClub', ['HairClub says it has been in business since 1976, has served more than 500,000 clients, and operates more than 100 in-person centers across the U.S., Canada and Puerto Rico.',
+                        'Its services include a prevention and regrowth program, Xtrands+ non-surgical hair replacement, scalp micropigmentation, laser therapy devices for home use, and hair transplants through affiliated Bosley Medical Group physicians.',
+                        'A consultation is free and in person with a hair loss specialist and includes a scalp and hair analysis, followed by a personalized plan.']),
+    ('About Dermatex', ['Dermatex has served Orange County since 1986, and is independently owned and operated, not part of any larger network or chain.',
+                        'Everything happens in one private studio in Laguna Hills. Your free consultation is one-on-one, about an hour, in the studio or by Zoom.',
+                        'Dermatex creates custom, non-surgical solutions for men and women: hair systems, additions, extensions, medical, chemo and alopecia wigs, and scalp micropigmentation. There is no surgery, no incision and no recovery period.']),
+    ('Who may prefer which', ['HairClub may suit someone who wants medical regrowth programs, prescription options or a hair transplant, or who values a large national network of centers.',
+                              'Dermatex may suit someone who wants a private, personal experience with a long-established local studio, and a custom non-surgical solution fitted and maintained by the same team.',
+                              'Neither is right for everyone. If your hair loss is sudden or unexplained, see a doctor first.']),
+    ('Questions to ask any provider', ['Is there a contract or minimum term, and how do I cancel?',
+                                       'Who owns my hair system, and what happens if I stop?',
+                                       'How often are visits, and what does each visit include?',
+                                       'What is my total cost in the first year, including maintenance and replacement systems?',
+                                       'Who will work with me, and will it be the same person each time?',
+                                       'Can I see examples and speak with a client?'])],
+    callout=(0, 'Compare in person', 'The best comparison is a free consultation at each. Bring this list of questions and compare the answers side by side.'))
+out += table('Side by side', 'Dermatex vs. HairClub.', 'HairClub details are from its public website as of ' + ASOF + '. Check with each provider for current information.',
+             ['', 'Dermatex', 'HairClub'],
+             [['In business', 'Serving Orange County since 1986', 'Since 1976; 500,000+ clients (per HairClub)'],
+              ['Ownership', 'Independently owned and operated', 'National company'],
+              ['Locations', 'One private studio in Laguna Hills', '100+ centers in the U.S., Canada and Puerto Rico'],
+              ['Non-surgical hair replacement', 'Custom hair systems, additions, extensions and wigs', 'Xtrands+ custom hair system'],
+              ['Surgical options', 'No surgery; non-surgical only', 'Hair transplants through affiliated Bosley Medical Group physicians'],
+              ['Other services', 'Scalp micropigmentation; medical, chemo and alopecia wigs', 'Prevention and regrowth program; scalp micropigmentation; home laser devices'],
+              ['Consultation', 'Free, private, one-on-one, about one hour; studio or Zoom', 'Free, in person, with scalp and hair analysis and a personalized plan'],
+              ['Published pricing', 'Not published; explained at your consultation', 'Starting prices listed: $349/month (prevention and regrowth), $400/month (Xtrands+); SMP typically $399 per session, three or more sessions'],
+              ['Contract and cancellation', 'Ask at your consultation', 'Ask at your consultation']])
+out += p('<strong>Note:</strong> Dermatex is independent and is not affiliated with HairClub or Bosley. HairClub and other names are trademarks of their owners and are used here only to identify them. HairClub information was taken from its public website on ' + ASOF + ' and may have changed. Dermatex does not offer hair transplants.', 'dx-note')
+out += p('<strong>Sources:</strong> HairClub, hairclub.com (landing page and Xtrands+ pages), accessed ' + ASOF + '. Dermatex information is from Dermatex.', 'dx-note')
+out += faq_block([
+    ('Is Dermatex affiliated with HairClub?', 'No. Dermatex is independently owned and operated and is not part of HairClub or any larger network or chain.'),
+    ('Does Dermatex offer hair transplants?', 'No. Dermatex offers non-surgical solutions. If surgery is a better fit for you, we will say so.'),
+    ('How much does Dermatex cost?', 'It depends on the option and plan. Your free consultation explains the choices and the full picture, with no pressure.'),
+    ('Can I visit both before deciding?', 'Yes, and we encourage it. Compare the answers to the questions above.')])
+out += related_cards([
+    rcard(MEN[0], MEN[1], 'Men', 'Men’s Hair Replacement', 'Custom systems made with natural human hair.', '/services/mens-hair-replacement/', 'Explore men’s options →'),
+    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
+    rcard(SMP[0], SMP[1], 'Cosmetic', 'Scalp Micropigmentation', 'A cosmetic option for the look of closely cropped hair.', '/services/scalp-micropigmentation/', 'Explore SMP →')])
+out += contact_block()
+out = re.sub(r'<!-- wp:paragraph \{"className":"dx-eyebrow"\} -->\n<p class="dx-eyebrow">[^<]*</p>\n<!-- /wp:paragraph -->\n(?=<!-- wp:heading)', '', out)
+out = re.sub(r'<!-- wp:paragraph \{"className":"dx-eyebrow"\} -->\n<p class="dx-eyebrow"></p>\n<!-- /wp:paragraph -->\n', '', out)
+out = out.replace('{"className":"dx-table"}', '{"className":"dx-table dx-table--zebra"}').replace('class="wp-block-table dx-table"', 'class="wp-block-table dx-table dx-table--zebra"')
+open(sys.argv[1], 'w').write(out)
