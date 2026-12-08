@@ -659,3 +659,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 	.dx-hero__media .dx-award { position: absolute; left: calc(100% + 16px); bottom: 0; flex: none; width: 200px; background: transparent; padding: 0; border-radius: 0; }
 	.dx-hero__media .dx-award img { width: 100%; max-width: none; }
 }
+
+/* Press mentions: tighten gap after the Who we are section (same-colour sections stack their padding) */
+.dx-section--press { padding-top: 0; margin-top: -48px; }
