@@ -4,7 +4,7 @@ W='/services/womens-hair-replacement/'
 out = hero_block('Hair extensions', 'Hair Extensions for Thinning Hair in Orange County',
                  'Add length, body and fullness to the hair you have, with human hair matched to yours. Private consultations in Laguna Hills.',
                  '2024/05/hair-extensions-laguna-hills.jpg')
-out += strip_block(['Serving Orange County since 1986', 'Free private consultation', 'Human hair, matched to you'])
+out += strip_block(['Serving Orange County since 1980', 'Free private consultation', 'Human hair, matched to you'])
 out += sticky_block()
 out += split_block('canvas', 'Amazing hair, amazing length', 'The look you love, added to your own hair.',
                    'Some women want more fullness, others want length, and some want both. Our extensions use human hair selected to match your color and texture, with an attachment method that is gentle on your natural hair.',

@@ -5,7 +5,7 @@ DS='2024/12/DermaStrand-Orange-County-scaled-1.jpg'
 out = hero_block('Hair additions · DermaStrand™', 'DermaStrand™ Hair Additions in Orange County',
                  'A lightweight way to add volume where you need it, blended with your own hair. For women and men. Private consultations in Laguna Hills.',
                  '2024/12/dermastrand-hair-addition-women-laguna-hills-ca.jpg')
-out += strip_block(['Serving Orange County since 1986', 'Free private consultation', 'Non-surgical, matched to your hair'])
+out += strip_block(['Serving Orange County since 1980', 'Free private consultation', 'Non-surgical, matched to your hair'])
 out += sticky_block()
 out += split_block('canvas', 'A simple, feather-light option', 'Add hair where you need it.',
                    'DermaStrand™ hair additions add new strands to your own hair, matched in color and texture, including at the crown. It is a non-surgical option, usually done in a single visit, and a good fit for early-stage thinning.',

@@ -3,7 +3,7 @@ from pagelib import *
 out = hero_block('Women’s hair replacement', 'Women’s Hair Replacement in Orange County',
                  'Hair systems, additions and wigs, matched to your hair and your life. Private consultations in Laguna Hills.',
                  '2021/10/wp-content.jpg')
-out += strip_block(['Serving Orange County since 1986', 'Free private consultation', 'Options for every stage of hair loss'])
+out += strip_block(['Serving Orange County since 1980', 'Free private consultation', 'Options for every stage of hair loss'])
 out += sticky_block()
 out += split_block('canvas', 'Options for every stage', 'From a little extra volume to full coverage.',
                    'Hair loss looks different for every woman, so we offer more than one solution. In a private consultation we talk through what is going on and what suits you.',

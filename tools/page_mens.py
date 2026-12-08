@@ -80,7 +80,7 @@ bg = f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"d
 out += grp('dx-subhero dx-subpage--service', bg + grp('', grp('dx-subhero__text dx-stack', text), align='wide'), tag='section')
 
 # 2 trust strip
-out += grp('dx-strip', grp('', ul(['Serving Orange County since 1986', 'Free private consultation', 'Non-surgical, custom-made'], 'dx-strip__list'), align='wide'), tag='section')
+out += grp('dx-strip', grp('', ul(['Serving Orange County since 1980', 'Free private consultation', 'Non-surgical, custom-made'], 'dx-strip__list'), align='wide'), tag='section')
 
 # 3 sticky bar
 sb = grp('dx-stickybar__row', grp('dx-stickybar__text', p('A private next step, whenever you’re ready.', 'dx-stickybar__title') + p('Free consultation · About one hour · Studio or Zoom', 'dx-stickybar__meta')) +
@@ -161,7 +161,7 @@ faqs = grp('dx-faq',
            faq('Can it get wet?', 'Yes. Swimming, working out and sweating are part of everyday life for our clients. Your specialist will explain how to care for your system.', True) +
            faq('How long does it last?', 'Your specialist will explain how long your system is designed to last and how regular maintenance keeps it looking its best.') +
            faq('Do I need to come in often?', 'Many clients visit about as often as they get a haircut. We’ll set a schedule that fits you.') +
-           faq('Does hair replacement really work?', 'Yes. Dermatex has been helping Orange County clients since 1986, and many have shared their results in our stories and reviews.') +
+           faq('Does hair replacement really work?', 'Yes. Dermatex has been helping Orange County clients since 1980, and many have shared their results in our stories and reviews.') +
            faq('What is the best hair replacement option for me?', 'Every client is different. At your private consultation we’ll talk through your options and give our recommendation.') +
            faq('What is the most effective treatment for hair loss?', 'For moderate to severe hair loss, or for younger men whose hair loss is progressing, non-surgical hair replacement is often the most effective option. A consultation can help you decide.') +
            faq('How do I get a personal quote?', 'Book a consultation. We’ll explain the available choices and the cost for your plan.'))

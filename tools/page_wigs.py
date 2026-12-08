@@ -3,7 +3,7 @@ from pagelib import *
 out = hero_block('Medical wigs', 'Medical, Chemo &amp; Alopecia Wigs in Orange County',
                  'Custom human hair wigs for hair loss from medical causes, fitted with care and privacy in Laguna Hills.',
                  '2024/05/female-hair-loss-treatment-orange-county.jpg')
-out += strip_block(['Serving Orange County since 1986', 'Private consultations', '100% human hair, custom-made'])
+out += strip_block(['Serving Orange County since 1980', 'Private consultations', '100% human hair, custom-made'])
 out += sticky_block()
 out += split_block('canvas', 'Medical hair loss', 'Gentle, personal wig fittings.',
                    'Our custom wigs are made from 100% human hair and matched to your texture, natural color, density and style. They are designed to be lightweight and gentle on a sensitive scalp.',

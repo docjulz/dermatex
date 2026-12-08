@@ -3,7 +3,7 @@ from pagelib import *
 out = hero_block('Scalp micropigmentation', 'Scalp Micropigmentation in Orange County',
                  'A cosmetic technique that uses pigment to create the look of closely cropped hair follicles, for men and women. Private consultations in Laguna Hills.',
                  '2025/02/Dermatex-Hair-Replacement-Orange-County-CA-Men-Women.jpg')
-out += strip_block(['Serving Orange County since 1986', 'Free private consultation', 'For men and women'])
+out += strip_block(['Serving Orange County since 1980', 'Free private consultation', 'For men and women'])
 out += sticky_block()
 out += split_block('canvas', 'A different approach', 'The look of fuller hair, without growing it.',
                    'Scalp micropigmentation (SMP) uses micro-needling and pigment to create the appearance of closely cropped hair follicles. It does not grow hair. It changes how your hair and scalp look.',

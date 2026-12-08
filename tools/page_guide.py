@@ -11,7 +11,7 @@ out += takeaways(['A transplant is a surgical procedure that takes about 4 to 8 
                   'Non-surgical replacement means no surgery, no incision and no recovery period.',
                   'Surgery depends on healthy donor hair and a stable pattern of loss, so not everyone is a candidate.',
                   'A transplant generally costs $4,000 to $15,000 and most insurance plans do not cover it.',
-                  'Dermatex has served Orange County since 1986. Your first consultation is free and private.'])
+                  'Dermatex has served Orange County since 1980. Your first consultation is free and private.'])
 out += download_band('/wp-content/uploads/2026/12/Dermatex-Guide-Surgical-vs-Nonsurgical-Hair-Replacement.pdf', 'compact', 'Prefer to read it later?', 'Download this guide as a PDF to print or share.', '4 pages · Free, no sign-up')
 out += prose([
     ('What surgical means', ['A hair transplant moves healthy hairs from a donor area, usually the back and sides of the scalp, to the areas that are thinning. Surgeons use one of two methods: removing a strip of scalp, or taking individual grafts one at a time.',
@@ -25,7 +25,7 @@ out += prose([
                                         'Cost is explained up front. We walk you through the choices and the full picture at your consultation, with no pressure.']),
     ('When surgery can make sense', ['A transplant can be a good fit for someone with a stable, well-defined pattern of loss, plenty of healthy donor hair, realistic expectations, and the budget, time and patience for surgery and recovery. A board-certified dermatologist or a qualified surgeon is the right person to assess that.',
                                      'We would rather tell you honestly what suits you than sell you the wrong thing. If surgery is a better fit, we will say so.']),
-    ('Why Dermatex', ['Serving Orange County since 1986: more than 40 years of helping men and women feel like themselves again.',
+    ('Why Dermatex', ['Serving Orange County since 1980: more than 40 years of helping men and women feel like themselves again.',
                       'Independently owned and operated: not part of any larger network or chain, so the advice you get is about you.',
                       'Private, one-on-one consultations: free, about one hour, in our Laguna Hills studio or by Zoom. Your questions come first.',
                       'Custom for every client: your solution is designed and matched to you, then looked after at regular visits.',

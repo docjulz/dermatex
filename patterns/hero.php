@@ -100,7 +100,7 @@
 <!-- wp:group {"className":"dx-trust","layout":{"type":"constrained","wideSize":"1312px"}} -->
 <div class="wp-block-group dx-trust">
 <!-- wp:html -->
-<ul class="alignwide"><li>Serving Orange County Since 1986</li><li>Private Consultations</li><li>Non-Surgical</li><li>Laguna Hills, CA</li></ul>
+<ul class="alignwide"><li>Serving Orange County Since 1980</li><li>Private Consultations</li><li>Non-Surgical</li><li>Laguna Hills, CA</li></ul>
 <!-- /wp:html -->
 </div>
 <!-- /wp:group -->

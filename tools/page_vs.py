@@ -6,7 +6,7 @@ out = hero_block('', 'Dermatex vs. HairClub',
                  '2021/10/wp-content.jpg', kind='info')
 toc = ['Why people choose Dermatex', 'Who it’s for', 'About HairClub', 'Side by side', 'Questions to ask any provider']
 out += info_main('Comparison guide', 'Two different ways to get help with hair loss.',
-                 ['HairClub is a national company with more than 100 centers. Dermatex is an independent, private studio in Laguna Hills that has served Orange County since 1986. Both offer a free consultation, and both can help you understand your options.',
+                 ['HairClub is a national company with more than 100 centers. Dermatex is an independent, private studio in Laguna Hills that has served Orange County since 1980. Both offer a free consultation, and both can help you understand your options.',
                   'This guide compares them on facts that can be checked, so you can decide what fits you. Information about HairClub comes from its public website as of ' + ASOF + '.'], toc)
 out += takeaways(['HairClub offers a wide range, including medical regrowth programs and hair transplants through affiliated physicians. Dermatex focuses on custom, non-surgical hair replacement.',
                   'Dermatex is independently owned and operated, with one private studio in Laguna Hills and one-on-one consultations.',
@@ -15,7 +15,7 @@ out += takeaways(['HairClub offers a wide range, including medical regrowth prog
 out += download_band('/wp-content/uploads/2026/12/Dermatex-Guide-Dermatex-vs-HairClub.pdf', 'compact', 'Prefer to read it later?', 'Download this comparison as a PDF to print or share.', '4 pages · Free, no sign-up')
 out += prose([
     ('Why people choose Dermatex', ['A studio, not a chain. Dermatex is independently owned and operated, with one private studio in Laguna Hills. There is no larger network behind it, so the people who greet you are the people who work with you.',
-                        'A story that began in 1986. For more than 40 years, Dermatex has helped men and women across Orange County feel like themselves again, one private conversation at a time.',
+                        'A story that began in 1980. For more than 40 years, Dermatex has helped men and women across Orange County feel like themselves again, one private conversation at a time.',
                         'It starts with you. Your free consultation is one-on-one, about an hour, in the studio or by Zoom. We listen first, then design a custom, non-surgical solution matched to your hair, your style and your life.',
                         'Rated 4.9 on Google from 146 reviews (as of ' + ASOF + ').',
                         'Clients tell it best. Spencer wore hats to cover his receding hairline, and today he no longer wears one. <a href="/stories/spencer/">Read Spencer’s story →</a> You can also <a href="/stories/">meet more Dermatex clients →</a>']),

@@ -4,7 +4,7 @@ W='/services/womens-hair-replacement/'
 out = hero_block('Virtuesse™ for women', 'Virtuesse Custom Hair Replacement for Women',
                  'A custom, non-surgical hair replacement made with human hair, matched to your own hair. Private consultations in Laguna Hills.',
                  '2024/05/womens-hair-replacement-laguna-hills.jpg')
-out += strip_block(['Serving Orange County since 1986', 'Free private consultation', 'Custom-made, non-surgical'])
+out += strip_block(['Serving Orange County since 1980', 'Free private consultation', 'Custom-made, non-surgical'])
 out += sticky_block()
 out += split_block('canvas', 'Live life without worrying about your hair', 'A custom system, made around you.',
                    'Virtuesse is a custom hair replacement system for women. It is made with human hair that can be matched to your own, and you choose how much hair is added. In a private consultation, our certified stylists look at your hair and scalp and talk through what suits you.',
