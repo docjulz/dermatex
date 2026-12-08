@@ -31,7 +31,7 @@
 <!-- wp:buttons -->
 <div class="wp-block-buttons">
 <!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="tel:+19493052661">Book a Consultation</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="tel:+19493052661">Book a Free Consultation</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

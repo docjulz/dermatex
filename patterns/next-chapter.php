@@ -23,7 +23,7 @@
 <p>Book a private consultation at our Laguna Hills studio.</p>
 <!-- /wp:paragraph -->
 <!-- wp:html -->
-<div class="dx-actions"><a class="wp-block-button__link wp-element-button" href="#contact" style="text-transform:uppercase">Book a Consultation</a><a class="dx-link-call" href="tel:+19493052661">Call (949) 305-2661</a></div>
+<div class="dx-actions"><a class="wp-block-button__link wp-element-button" href="#contact" style="text-transform:uppercase">Book a Free Consultation</a><a class="dx-link-call" href="tel:+19493052661">Call (949) 305-2661</a></div>
 <!-- /wp:html -->
 
 </div>

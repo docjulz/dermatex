@@ -136,7 +136,7 @@ def hero(kind, crumbs_eyebrow, h1, intro, bg):
         eyebrow(crumbs_eyebrow) +
         h(1, h1) +
         p(intro, 'dx-lede') +
-        buttons(button('Book a Consultation', BOOK, 'gold'), button('Call (949) 305-2661', TEL, 'outline'))
+        buttons(button('Book a Free Consultation', BOOK, 'gold'), button('Call (949) 305-2661', TEL, 'outline'))
     )
     body = (hero_bg(bg) if bg else '') + grp(grp(inner, 'dx-subhero__text dx-stack'), '', align='wide')
     return grp(body, f'dx-subhero dx-subpage--{kind}', tag='section', layout=CONSTRAINED)
@@ -146,7 +146,7 @@ def contact_band(style='canvas', heading='Schedule your private consultation'):
     head = grp(
         grp(eyebrow('Let’s talk about you') + h(2, heading) +
             p('A free, private conversation. About one hour, in our Laguna Hills studio or by Zoom.'), 'dx-stack') +
-        buttons(button('Book a Consultation', BOOK), button('Call (949) 305-2661', TEL, 'outline'), cls='dx-contact__buttons'),
+        buttons(button('Book a Free Consultation', BOOK), button('Call (949) 305-2661', TEL, 'outline'), cls='dx-contact__buttons'),
         'dx-contact__head')
     info = grp(
         grp(eyebrow('Call the studio') + p('<a href="tel:+19493052661">(949) 305-2661</a>'), 'dx-stack') +
@@ -158,7 +158,7 @@ def contact_band(style='canvas', heading='Schedule your private consultation'):
 
 
 def consult_card(copy='Bring your questions to a free, private consultation.'):
-    return grp(h(3, 'You don’t have to figure it out alone.') + p(copy) + buttons(button('Book a Consultation', BOOK, 'gold')), 'dx-aside-cta')
+    return grp(h(3, 'You don’t have to figure it out alone.') + p(copy) + buttons(button('Book a Free Consultation', BOOK, 'gold')), 'dx-aside-cta')
 
 
 def article_cards(cards, eyebrow_default=None):
@@ -342,7 +342,7 @@ def trust_strip():
 
 def sticky_bar():
     left = grp(p('A private next step, whenever you’re ready.', 'dx-stickybar__title') + p('Free consultation · About one hour · Studio or Zoom', 'dx-stickybar__meta'), 'dx-stickybar__text')
-    return grp(grp(left + p('<a href="tel:+19493052661">(949) 305-2661</a>', 'dx-stickybar__phone') + buttons(button('Book a Consultation', BOOK, 'gold')), 'dx-stickybar__row', align='wide'),
+    return grp(grp(left + p('<a href="tel:+19493052661">(949) 305-2661</a>', 'dx-stickybar__phone') + buttons(button('Book a Free Consultation', BOOK, 'gold')), 'dx-stickybar__row', align='wide'),
                'dx-stickybar', tag='section', layout=CONSTRAINED)
 
 
@@ -435,7 +435,7 @@ def related():
 # ---------- empty bands ----------
 def empty_band(style):
     return band(style, eyebrow('Eyebrow label') + h(2, 'Section heading') + p('Add your content here. Change the band color from Styles in the block sidebar.') +
-                buttons(button('Book a Consultation', BOOK, 'gold')))
+                buttons(button('Book a Free Consultation', BOOK, 'gold')))
 
 
 # ---------- output ----------

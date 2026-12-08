@@ -6,6 +6,6 @@ out = hero_block('Contact', 'Contact Dermatex Hair Replacement',
 out += info_cards()
 out += form_block('soft', 'Send a message', 'How can we help?',
                   'Tell us a little about what you are looking for. We will reply during studio hours.',
-                  btns(btn('Book a Consultation', BOOK, 'is-style-gold')))
+                  btns(btn('Book a Free Consultation', BOOK, 'is-style-gold')))
 out += map_block()
 open(sys.argv[1], 'w').write(out)

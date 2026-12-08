@@ -75,7 +75,7 @@ hero_inner = grp('', '', align='wide')  # placeholder, replaced below
 text = (p('[dx_breadcrumb]', 'dx-crumbs') + p('Men’s hair replacement', 'dx-eyebrow') +
         '<!-- wp:heading {"level":1} -->\n<h1 class="wp-block-heading">Men’s Hair Replacement in Orange County</h1>\n<!-- /wp:heading -->\n' +
         p('Custom, non-surgical hair systems made with natural human hair and matched to your color, density and style. Private consultations in Laguna Hills.', 'dx-lede') +
-        btns(btn('Book a Consultation', BOOK, 'is-style-gold') + btn('Call (949) 305-2661', TEL, 'is-style-outline')))
+        btns(btn('Book a Free Consultation', BOOK, 'is-style-gold') + btn('Call (949) 305-2661', TEL, 'is-style-outline')))
 bg = f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"dx-subhero__bg"}} -->\n<figure class="wp-block-image size-full dx-subhero__bg"><img src="{B}2023/09/mm1.jpg" alt=""/></figure>\n<!-- /wp:image -->\n'
 out += grp('dx-subhero dx-subpage--service', bg + grp('', grp('dx-subhero__text dx-stack', text), align='wide'), tag='section')
 
@@ -84,7 +84,7 @@ out += grp('dx-strip', grp('', ul(['Serving Orange County since 1980', 'Free pri
 
 # 3 sticky bar
 sb = grp('dx-stickybar__row', grp('dx-stickybar__text', p('A private next step, whenever you’re ready.', 'dx-stickybar__title') + p('Free consultation · About one hour · Studio or Zoom', 'dx-stickybar__meta')) +
-         p(f'<a href="{TEL}">(949) 305-2661</a>', 'dx-stickybar__phone') + btns(btn('Book a Consultation', BOOK, 'is-style-gold')), align='wide')
+         p(f'<a href="{TEL}">(949) 305-2661</a>', 'dx-stickybar__phone') + btns(btn('Book a Free Consultation', BOOK, 'is-style-gold')), align='wide')
 out += grp('dx-stickybar', sb, tag='section')
 
 # 4 intro split
@@ -176,7 +176,7 @@ out += section('soft', p('Other ways / Personal choices', 'dx-eyebrow') + h('Kee
 # 15 contact
 head = grp('dx-contact__head', grp('dx-stack', p('Let’s talk about you', 'dx-eyebrow') + h('Schedule your private consultation') +
                                    p('A free, private conversation. About one hour, in our Laguna Hills studio or by Zoom.')) +
-           btns(btn('Book a Consultation', BOOK) + btn('Call (949) 305-2661', TEL, 'is-style-outline'), 'dx-contact__buttons'))
+           btns(btn('Book a Free Consultation', BOOK) + btn('Call (949) 305-2661', TEL, 'is-style-outline'), 'dx-contact__buttons'))
 info = grp('dx-contact__info',
            grp('dx-stack', p('Call the studio', 'dx-eyebrow') + p(f'<a href="{TEL}">(949) 305-2661</a>')) +
            grp('dx-stack', p('Visit Laguna Hills', 'dx-eyebrow') + p('<a href="https://maps.app.goo.gl/XzdoxBuNySrudMFd7">23201 Mill Creek Dr #225<br>Laguna Hills, CA 92653</a>')) +

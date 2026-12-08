@@ -35,7 +35,7 @@
 <!-- wp:buttons -->
 <div class="wp-block-buttons">
 <!-- wp:button {"className":"is-style-gold"} -->
-<div class="wp-block-button is-style-gold"><a class="wp-block-button__link wp-element-button" href="/#contact">Book a Consultation</a></div>
+<div class="wp-block-button is-style-gold"><a class="wp-block-button__link wp-element-button" href="/#contact">Book a Free Consultation</a></div>
 <!-- /wp:button -->
 <!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+19493052661">Call (949) 305-2661</a></div>
@@ -341,7 +341,7 @@
 <!-- wp:buttons {"className":"dx-contact__buttons"} -->
 <div class="wp-block-buttons dx-contact__buttons">
 <!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/#contact">Book a Consultation</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/#contact">Book a Free Consultation</a></div>
 <!-- /wp:button -->
 <!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+19493052661">Call (949) 305-2661</a></div>

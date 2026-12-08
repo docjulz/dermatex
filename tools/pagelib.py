@@ -74,7 +74,7 @@ def hero_block(eyebrow, h1, lede, bgpath, kind='service'):
     text = (p('[dx_breadcrumb]', 'dx-crumbs') + (p(eyebrow, 'dx-eyebrow') if eyebrow else '') +
             f'<!-- wp:heading {{"level":1}} -->\n<h1 class="wp-block-heading">{h1}</h1>\n<!-- /wp:heading -->\n' +
             p(lede, 'dx-lede') +
-            btns(btn('Book a Consultation', BOOK, 'is-style-gold') + btn('Call (949) 305-2661', TEL, 'is-style-outline')))
+            btns(btn('Book a Free Consultation', BOOK, 'is-style-gold') + btn('Call (949) 305-2661', TEL, 'is-style-outline')))
     bg = f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"dx-subhero__bg"}} -->\n<figure class="wp-block-image size-full dx-subhero__bg"><img src="{B}{bgpath}" alt=""/></figure>\n<!-- /wp:image -->\n'
     return grp(f'dx-subhero dx-subpage--{kind}', bg + grp('', grp('dx-subhero__text dx-stack', text), align='wide'), tag='section')
 
@@ -83,13 +83,13 @@ def strip_block(items):
 
 def sticky_block():
     sb = grp('dx-stickybar__row', grp('dx-stickybar__text', p('A private next step, whenever you’re ready.', 'dx-stickybar__title') + p('Free consultation · About one hour · Studio or Zoom', 'dx-stickybar__meta')) +
-             p(f'<a href="{TEL}">(949) 305-2661</a>', 'dx-stickybar__phone') + btns(btn('Book a Consultation', BOOK, 'is-style-gold')), align='wide')
+             p(f'<a href="{TEL}">(949) 305-2661</a>', 'dx-stickybar__phone') + btns(btn('Book a Free Consultation', BOOK, 'is-style-gold')), align='wide')
     return grp('dx-stickybar', sb, tag='section')
 
 def contact_block():
     head = grp('dx-contact__head', grp('dx-stack', p('Let’s talk about you', 'dx-eyebrow') + h('Schedule your private consultation') +
                                        p('A free, private conversation. About one hour, in our Laguna Hills studio or by Zoom.')) +
-               btns(btn('Book a Consultation', BOOK) + btn('Call (949) 305-2661', TEL, 'is-style-outline'), 'dx-contact__buttons'))
+               btns(btn('Book a Free Consultation', BOOK) + btn('Call (949) 305-2661', TEL, 'is-style-outline'), 'dx-contact__buttons'))
     info = grp('dx-contact__info',
                grp('dx-stack', p('Call the studio', 'dx-eyebrow') + p(f'<a href="{TEL}">(949) 305-2661</a>')) +
                grp('dx-stack', p('Visit Laguna Hills', 'dx-eyebrow') + p('<a href="https://maps.app.goo.gl/XzdoxBuNySrudMFd7">23201 Mill Creek Dr #225<br>Laguna Hills, CA 92653</a>')) +
@@ -153,7 +153,7 @@ def hx(text, anchor, lvl=2):
     return f'<!-- wp:heading {a} -->\n<h{lvl} class="wp-block-heading" id="{anchor}">{text}</h{lvl}>\n<!-- /wp:heading -->\n'
 def info_main(eyebrow, title, paras, toc):
     main = grp('dx-info-main dx-stack', p('[dx_reading_time]', 'dx-meta-line') + p(eyebrow, 'dx-eyebrow') + h(title) + ''.join(p(x) for x in paras))
-    cta = grp('dx-aside-cta', h('You don’t have to figure it out alone.', 3) + p('Bring your questions to a free, private consultation.') + btns(btn('Book a Consultation', BOOK, 'is-style-gold')))
+    cta = grp('dx-aside-cta', h('You don’t have to figure it out alone.', 3) + p('Bring your questions to a free, private consultation.') + btns(btn('Book a Free Consultation', BOOK, 'is-style-gold')))
     aside = grp('dx-info-aside', grp('dx-tocnav', p('On this page', 'dx-eyebrow') + ul([f'<a href="#{slug(t)}">{t}</a>' for t in toc], 'dx-tocnav__list') + cta))
     return section('canvas', grp('dx-info-layout', main + aside))
 def takeaways(items):
