@@ -662,3 +662,29 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
 /* Press mentions: tighten gap after the Who we are section (same-colour sections stack their padding) */
 .wp-block-group.dx-section.dx-section--press { padding-top: 0; margin-top: -48px; }
+
+/* Homepage hero: tablet and mobile (one navy block; photo fades into content; video + award row) */
+@media (max-width: 1099px) {
+	.dx-hero { background: var(--wp--preset--color--primary); padding-bottom: 36px; }
+	.dx-hero .dx-slider { position: relative; }
+	.dx-hero .dx-slider::after { content: ""; position: absolute; inset: auto 0 0 0; height: 70%; background: linear-gradient(to top, var(--wp--preset--color--primary) 8%, rgba(17,27,46,0)); pointer-events: none; }
+	.dx-hero__grid { position: relative; z-index: 2; margin-top: -110px; gap: 0; filter: none; }
+	.dx-hero__card { background: transparent; box-shadow: none; border-radius: 0; color: #fff; }
+	.dx-hero__card h1, .dx-hero__card p, .dx-hero__card label, .dx-hero__card small, .dx-hero__card a:not(.wp-block-button__link) { color: #fff; }
+	.dx-hero__card .dx-catch { color: var(--wp--preset--color--gold); }
+	.dx-hero__card p { opacity: .9; }
+	.dx-hero__card .wp-block-button__link, .dx-hero__card form button { background: var(--wp--preset--color--gold); color: var(--wp--preset--color--primary); }
+	.dx-hero__media { flex-direction: row; align-items: center; gap: 16px; width: 100%; max-width: none; box-sizing: border-box; padding: 8px 20px 0; margin: 0; background: transparent; border-radius: 0; box-shadow: none; position: relative; z-index: 2; }
+	.dx-hero__media::before { content: none; }
+	.dx-hero__media .dx-hero__video { flex: 0 0 46%; width: 46%; margin: 0; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+	.dx-hero__media .dx-award { flex: 1 1 0; min-width: 0; margin: 0; }
+	.dx-hero__media .dx-award img { width: 100%; max-width: 200px; margin: 0 auto; }
+}
+@media (min-width: 700px) and (max-width: 1099px) {
+	.dx-hero .dx-slider, .dx-hero .dx-slider img { max-height: 420px; }
+	.dx-hero__grid { display: flex; flex-direction: row; align-items: center; gap: 24px; margin-top: -90px; }
+	.dx-hero__card { flex: 1 1 0; min-width: 0; }
+	.dx-hero__media { flex: 0 0 240px; width: 240px; flex-direction: column; padding: 0 20px 0 0; gap: 14px; }
+	.dx-hero__media .dx-hero__video { flex: none; width: 100%; }
+	.dx-hero__media .dx-award img { max-width: 170px; }
+}
