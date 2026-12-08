@@ -603,3 +603,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-download__action .wp-block-buttons { margin: 0; }
 .dx-section.is-style-band-canvas:has(.dx-download--compact) { padding-block: 24px; }
 .is-style-band-navy .dx-download .dx-note { opacity: .8; }
+
+/* Vertical (9:16) YouTube Short embed */
+.dx-embed--vertical { max-width: 340px; margin-inline: auto; }
+.dx-embed--vertical .wp-block-embed__wrapper { border-radius: 8px; overflow: hidden; }
