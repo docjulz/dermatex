@@ -661,4 +661,4 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 }
 
 /* Press mentions: tighten gap after the Who we are section (same-colour sections stack their padding) */
-.dx-section--press { padding-top: 0; margin-top: -48px; }
+.wp-block-group.dx-section.dx-section--press { padding-top: 0; margin-top: -48px; }
