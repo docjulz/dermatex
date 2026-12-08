@@ -632,3 +632,12 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 	.dx-hero__media .dx-award img { width: 100%; max-width: 210px; }
 }
 .dx-hero__video iframe { pointer-events: none; }
+
+/* Hero media: equal-height columns on desktop */
+@media (min-width: 1100px) {
+	.dx-hero__media { align-items: stretch; width: 520px; max-width: 520px; }
+	.dx-hero__media .dx-hero__video { flex: 0 0 230px; width: 230px; }
+	.dx-hero__media .dx-award { display: flex; align-items: center; justify-content: center; background: #fff; border-radius: 10px; padding: 12px; box-sizing: border-box; }
+	.dx-hero__media .dx-award a { display: block; width: 100%; }
+	.dx-hero__media .dx-award img { width: 100%; max-width: 220px; margin: 0 auto; }
+}
