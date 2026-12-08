@@ -641,3 +641,10 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 	.dx-hero__media .dx-award a { display: block; width: 100%; }
 	.dx-hero__media .dx-award img { width: 100%; max-width: 220px; margin: 0 auto; }
 }
+
+/* Hero media: match the height of the hero card on desktop */
+@media (min-width: 1100px) {
+	.dx-hero__media { align-self: stretch; width: auto; max-width: none; }
+	.dx-hero__media .dx-hero__video { flex: 0 0 auto; width: auto; height: auto; align-self: stretch; aspect-ratio: 9 / 16; }
+	.dx-hero__media .dx-award { flex: 0 0 220px; }
+}
