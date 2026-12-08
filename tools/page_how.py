@@ -38,7 +38,6 @@ out += faq_block([
     ('Can I swim and work out?', 'Our clients are active. Your specialist will explain how to care for your option.')])
 out += related_cards([
     rcard(MEN[0], MEN[1], 'Men', 'Men’s Hair Replacement', 'Custom systems made with natural human hair.', '/services/mens-hair-replacement/', 'Explore men’s options →'),
-    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
-    rcard(SMP[0], SMP[1], 'Cosmetic', 'Scalp Micropigmentation', 'A cosmetic option for the look of closely cropped hair.', '/services/scalp-micropigmentation/', 'Explore SMP →')])
+    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →')])
 out += contact_block()
 open(sys.argv[1], 'w').write(out)

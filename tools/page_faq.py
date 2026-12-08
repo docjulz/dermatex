@@ -35,7 +35,7 @@ groups = [
 out += faq_groups(groups)
 out += related_cards([
     rcard(MEN[0], MEN[1], 'Men', 'Men’s Hair Replacement', 'Custom systems made with natural human hair.', '/services/mens-hair-replacement/', 'Explore men’s options →'),
-    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
+    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
     rcard(WIG[0], WIG[1], 'Wigs', 'Medical &amp; Chemo Wigs', 'Gentle, personal guidance for hair loss from medical causes.', '/services/medical-wigs/', 'Explore wigs →')])
 out += contact_block()
 open(sys.argv[1], 'w').write(out)

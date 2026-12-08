@@ -129,7 +129,7 @@ def faq_block(items):
     return section('white', p('Good questions', 'dx-eyebrow') + h('A little clarity, before we meet.') + f + p('<a href="/how-it-works/faq/">See all questions →</a>'))
 
 def related_block(cards):
-    r = grp('dx-grid dx-grid--3', ''.join(product(*c) for c in cards))
+    r = grp(f'dx-grid dx-grid--{len(cards)}', ''.join(product(*c) for c in cards))
     return section('soft', p('Other ways / Personal choices', 'dx-eyebrow') + h('Keep your options open.') + r)
 
 def reviews_block(revs_):
@@ -185,7 +185,7 @@ def download_band(href, kind, title, text, meta):
     return section('navy', grp('dx-download dx-stack', p('Take it with you', 'dx-eyebrow') + h(title) + p(text) + b + p(meta, 'dx-note')))
 
 def related_cards(cards):
-    return section('soft', p('Keep exploring', 'dx-eyebrow') + h('A little more guidance.') + grp('dx-grid dx-grid--3', ''.join(product(*c) for c in cards)))
+    return section('soft', p('Keep exploring', 'dx-eyebrow') + h('A little more guidance.') + grp(f'dx-grid dx-grid--{len(cards)}', ''.join(product(*c) for c in cards)))
 def rcard(path, alt, eyebrow, title, text, href, label='Read more →'):
     return (path, alt, eyebrow, title, text, label, href)
 

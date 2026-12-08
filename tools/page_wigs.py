@@ -34,8 +34,7 @@ out += faq_block([
     ('Is a wig covered by insurance?', 'Coverage varies by plan and situation. Ask your insurance provider and your accountant, and we can talk it through at your consultation.'),
     ('How do I get a personal quote?', 'Book a consultation. We’ll explain the available choices and the cost for your plan.')])
 out += related_block([
-    card(WOMEN, 'Women’s Hair Replacement', 'Virtuesse, additions, extensions and more.', '/services/womens-hair-replacement/'),
-    card(MEN, 'Men’s Hair Replacement', 'Custom, non-surgical systems made with natural human hair.', '/services/mens-hair-replacement/'),
-    card(SMP, 'Scalp Micropigmentation', 'A cosmetic option for the look of closely cropped hair.', '/services/scalp-micropigmentation/')])
+    card(WOMEN, 'Women’s Hair Replacement', 'Virtuesse, additions and more.', '/services/womens-hair-replacement/'),
+    card(MEN, 'Men’s Hair Replacement', 'Custom, non-surgical systems made with natural human hair.', '/services/mens-hair-replacement/')])
 out += contact_block()
 open(sys.argv[1], 'w').write(out)

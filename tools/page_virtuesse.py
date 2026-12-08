@@ -40,7 +40,6 @@ out += faq_block([
     ('How do I get a personal quote?', 'Book a consultation. We’ll explain the available choices and the cost for your plan.')])
 out += related_block([
     card(WOMEN, 'Hair Additions (DermaStrand™)', 'A lightweight option that blends new strands with your own hair.', W+'hair-additions/'),
-    card(WOMEN, 'Hair Extensions', 'Add fullness, body and length to the hair you have.', W+'hair-extensions/'),
     card(WIG, 'Medical &amp; Chemo Wigs', 'Gentle, personal guidance for hair loss from medical causes.', '/services/medical-wigs/')])
 out += contact_block()
 open(sys.argv[1], 'w').write(out)

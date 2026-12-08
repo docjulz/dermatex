@@ -51,8 +51,7 @@ out += faq_block([
 out += section('canvas', grp('dx-footnotes', p('<strong>Sources:</strong> American Academy of Dermatology (aad.org); Cleveland Clinic; Mayo Clinic; WebMD, &ldquo;Hair Transplants: What to Expect&rdquo;; Healthline, &ldquo;Is a hair transplant permanent?&rdquo;; True, R.H., &ldquo;Is Every Patient of Hair Loss a Candidate for Hair Transplant?&rdquo; (2021).', 'dx-note')))
 out += related_cards([
     rcard(MEN[0], MEN[1], 'Men', 'Men’s Hair Replacement', 'Custom systems made with natural human hair.', '/services/mens-hair-replacement/', 'Explore men’s options →'),
-    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
-    rcard(SMP[0], SMP[1], 'Cosmetic', 'Scalp Micropigmentation', 'A cosmetic option for the look of closely cropped hair.', '/services/scalp-micropigmentation/', 'Explore SMP →')])
+    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →')])
 out += contact_block()
 import re
 # no eyebrows above headings (client preference); keep non-heading labels like "On this page"

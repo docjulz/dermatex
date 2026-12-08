@@ -169,8 +169,7 @@ out += section('white', p('Good questions', 'dx-eyebrow') + h('A little clarity,
 
 # 14 related
 rel = grp('dx-grid dx-grid--3',
-          product('2024/05/womens-hair-extensions-laguna-hills.jpg', 'Woman with long natural hair', 'Explore your options', 'Women’s Hair Replacement', 'Virtuesse, DermaStrand additions, extensions and more.', 'Explore this service →', '/services/womens-hair-replacement/') +
-          product('2025/07/smp-scalp-micropigmentation-laguna-hills-ca.jpg', 'Smiling man with a natural hairline', 'Explore your options', 'Scalp Micropigmentation', 'A cosmetic option for the look of a closer-cropped style.', 'Explore this service →', '/services/scalp-micropigmentation/') +
+          product('2024/05/womens-hair-extensions-laguna-hills.jpg', 'Woman with long natural hair', 'Explore your options', 'Women’s Hair Replacement', 'Virtuesse, DermaStrand additions and more.', 'Explore this service →', '/services/womens-hair-replacement/') +
           product('2021/09/human-hair-wigs-orange-county.jpg', 'Woman with a natural-looking human hair wig', 'Explore your options', 'Medical &amp; Chemo Wigs', 'Gentle, personal guidance for hair loss from medical causes.', 'Explore this service →', '/services/medical-wigs/'))
 out += section('soft', p('Other ways / Personal choices', 'dx-eyebrow') + h('Keep your options open.') + rel)
 

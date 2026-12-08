@@ -16,8 +16,8 @@ out += features_block('soft', 'How we work', 'Personal from the first conversati
     ('Ongoing', 'We handle the upkeep and show you how to care for your hair at home.')])
 out += section('white', p('What we offer', 'dx-eyebrow') + h('Solutions for men, women and medical hair loss.') +
     grp('dx-grid dx-grid--3',
-        product(*MEN, 'Men', 'Men’s hair replacement', 'Custom hair systems and scalp micropigmentation for men.', 'Learn more →', '/services/mens-hair-replacement/') +
-        product(*WOMEN, 'Women', 'Women’s hair replacement', 'Hair systems, additions and extensions for fuller, natural-looking hair.', 'Learn more →', '/services/womens-hair-replacement/') +
+        product(*MEN, 'Men', 'Men’s hair replacement', 'Custom hair systems for men.', 'Learn more →', '/services/mens-hair-replacement/') +
+        product(*WOMEN, 'Women', 'Women’s hair replacement', 'Hair systems and additions for fuller, natural-looking hair.', 'Learn more →', '/services/womens-hair-replacement/') +
         product(*WIG, 'Medical', 'Medical, chemo &amp; alopecia wigs', 'Custom human hair wigs, fitted with care and privacy.', 'Learn more →', '/services/medical-wigs/')))
 out += section('soft', grp('dx-stack', p('Our team', 'dx-eyebrow') + h('Meet the people behind Dermatex.') +
     p('Team introductions are coming soon. In the meantime, call us at <a href="' + TEL + '">(949) 305-2661</a> and we’ll be glad to help.')))

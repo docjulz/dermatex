@@ -54,8 +54,7 @@ out += faq_block([
     ('Can I visit both before deciding?', 'Yes, and we encourage it. Compare the answers to the questions above.')])
 out += related_cards([
     rcard(MEN[0], MEN[1], 'Men', 'Men’s Hair Replacement', 'Custom systems made with natural human hair.', '/services/mens-hair-replacement/', 'Explore men’s options →'),
-    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions, extensions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →'),
-    rcard(SMP[0], SMP[1], 'Cosmetic', 'Scalp Micropigmentation', 'A cosmetic option for the look of closely cropped hair.', '/services/scalp-micropigmentation/', 'Explore SMP →')])
+    rcard(WOMEN[0], WOMEN[1], 'Women', 'Women’s Hair Replacement', 'Systems, additions and wigs.', '/services/womens-hair-replacement/', 'Explore women’s options →')])
 out += contact_block()
 out = re.sub(r'<!-- wp:paragraph \{"className":"dx-eyebrow"\} -->\n<p class="dx-eyebrow">[^<]*</p>\n<!-- /wp:paragraph -->\n(?=<!-- wp:heading)', '', out)
 out = re.sub(r'<!-- wp:paragraph \{"className":"dx-eyebrow"\} -->\n<p class="dx-eyebrow"></p>\n<!-- /wp:paragraph -->\n', '', out)

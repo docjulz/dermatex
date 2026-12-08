@@ -30,13 +30,11 @@ out += expect_block([
 out += cost_block('Cost depends on how much hair is added and your plan. We’ll go over it with you at your consultation, including ongoing care.')
 out += faq_block([
     ('What are DermaStrand™ hair additions?', 'A non-surgical way to add strands to your own hair for more volume, matched to your color and texture.'),
-    ('Is it the same as extensions?', 'Not quite. Hair additions are aimed at adding volume where you are thinning. Extensions add length and fullness. Your specialist can help you choose.'),
     ('Is it for men too?', 'Yes. Hair additions can work for men and women with early-stage thinning.'),
     ('Will the added hair shed?', 'Yes. Added strands shed naturally over time, so follow-up care is part of the plan.'),
     ('How do I get a personal quote?', 'Book a consultation. We’ll explain the available choices and the cost for your plan.')])
 out += related_block([
     card(WOMEN, 'Virtuesse™ Hair Replacement', 'A custom, non-surgical system for fuller coverage.', W+'virtuesse/'),
-    card(WOMEN, 'Hair Extensions', 'Add fullness, body and length to the hair you have.', W+'hair-extensions/'),
     card(MEN, 'Men’s Hair Replacement', 'Custom, non-surgical systems made with natural human hair.', '/services/mens-hair-replacement/')])
 out += contact_block()
 open(sys.argv[1], 'w').write(out)
