@@ -688,3 +688,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 	.dx-hero__media .dx-hero__video { flex: none; width: 100%; }
 	.dx-hero__media .dx-award img { max-width: 170px; }
 }
+@media (max-width: 1099px) {
+	body .wp-block-group.dx-hero { background: var(--wp--preset--color--primary); }
+	body .dx-hero__card form small { color: rgba(255,255,255,.85); }
+}
