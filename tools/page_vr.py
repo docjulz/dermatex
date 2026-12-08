@@ -8,14 +8,14 @@ def vembed(vid, caption):
             f'<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-9-16 wp-has-aspect-ratio dx-embed--vertical"><div class="wp-block-embed__wrapper">\n{url}\n</div><figcaption class="wp-element-caption">{caption}</figcaption></figure>\n<!-- /wp:embed -->\n')
 
 out = hero_block('Men’s hair replacement', 'Virtual Reality Hair Replacement for Men in Orange County',
-                 'A custom, non-surgical hair system made with natural human hair and matched to your own. Private consultations in Laguna Hills.',
+                 'Virtual Reality is our custom, non-surgical hair replacement for men, made with natural human hair and matched to your own. Private consultations in Laguna Hills.',
                  '2023/09/mm1.jpg')
 out += strip_block(['Serving Orange County for over 40 years', 'Free private consultation', 'Custom-made, non-surgical'])
 out += sticky_block()
 
 # answer-first intro with the video
 left = grp('dx-stack', p('What it is', 'dx-eyebrow') + h('What is Virtual Reality hair replacement?') +
-           p('<strong>Virtual Reality is Dermatex’s custom, non-surgical hair system for men.</strong> It is individually made with natural human hair, matched to the color, density and angle of growth of your own hair, and fitted and styled so it blends in. There is no surgery and no recovery period.') +
+           p('<strong>Virtual Reality is Dermatex’s custom, non-surgical hair replacement for men.</strong> It is individually made with natural human hair, matched to the color, density and angle of growth of your own hair, and fitted and styled so it blends in. There is no surgery and no recovery period.') +
            p('It is made for men with male pattern baldness, thinning hair, or medically related hair loss, and for anyone who wants a natural result without surgery. Your free, private consultation in our Laguna Hills studio (or by Zoom) is where you see if it is right for you.') +
            p('Who it’s for', 'dx-eyebrow') +
            ul(['Men with male pattern baldness', 'Men with thinning hair', 'Men with medically related hair loss', 'Anyone who wants a natural result without surgery'], 'dx-checks'))
@@ -52,7 +52,7 @@ out += cost_block('Every Virtual Reality system is custom-made, so cost depends 
 
 FAQS = [
     ('What is Virtual Reality hair replacement?', 'Virtual Reality is Dermatex’s custom, non-surgical hair system for men. It is made with natural human hair and matched to the color, density and angle of growth of your own hair, then fitted and styled to blend in.'),
-    ('Is Virtual Reality hair replacement surgical?', 'No. There is no surgery, no incision and no recovery period.'),
+    ('Is Virtual Reality a non-surgical hair replacement for men?', 'Yes. There is no surgery, no incision and no recovery period. It is a custom hair system, fitted and styled to blend with your own hair.'),
     ('Can I swim and work out with it?', 'Yes. Swimming, working out and sweating are part of everyday life for our clients. Your specialist will explain how to care for your system.'),
     ('How long does it last?', 'Your specialist will explain how long your system is designed to last and how regular maintenance keeps it looking its best.'),
     ('How often do I need to come in?', 'Many clients visit about as often as they get a haircut. We’ll set a schedule that fits you.'),
