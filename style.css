@@ -648,3 +648,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 	.dx-hero__media .dx-hero__video { flex: 0 0 260px; width: 260px; height: auto; aspect-ratio: auto; align-self: stretch; min-height: 0; }
 	.dx-hero__media .dx-award { flex: 1 1 0; }
 }
+@media (min-width: 1100px) {
+	.dx-hero__card { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+}
