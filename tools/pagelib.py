@@ -29,9 +29,10 @@ def ul(items, cls):
     li = ''.join(f'<!-- wp:list-item -->\n<li>{i}</li>\n<!-- /wp:list-item -->\n' for i in items)
     return f'<!-- wp:list {{"className":"{cls}"}} -->\n<ul class="wp-block-list {cls}">{li}</ul>\n<!-- /wp:list -->\n'.replace('</li>\n<!-- /wp:list-item -->\n</ul>', '</li>\n<!-- /wp:list-item -->\n</ul>')
 def btn(label, href, cls=None):
+    ext = ' target="_blank" rel="noopener"' if href.startswith('http') else ''
     c = f' {{"className":"{cls}"}}' if cls else ''
     cc = f' {cls}' if cls else ''
-    return f'<!-- wp:button{c} -->\n<div class="wp-block-button{cc}"><a class="wp-block-button__link wp-element-button" href="{href}">{label}</a></div>\n<!-- /wp:button -->\n'
+    return f'<!-- wp:button{c} -->\n<div class="wp-block-button{cc}"><a class="wp-block-button__link wp-element-button" href="{href}"{ext}>{label}</a></div>\n<!-- /wp:button -->\n'
 def btns(inner, cls=None):
     c = f' {{"className":"{cls}"}}' if cls else ''
     cc = f' {cls}' if cls else ''
@@ -67,7 +68,7 @@ def review(text, name, src):
     return grp('dx-review', p(text, 'dx-review__quote') + p(f'<strong>{name}</strong>') + p(src, 'dx-note'))
 
 
-BOOK = '/consultation/'
+BOOK = 'https://forms.vagaro.com/6b1ad4b65c46be81d230845f'
 TEL = 'tel:+19493052661'
 
 def hero_block(eyebrow, h1, lede, bgpath, kind='service'):

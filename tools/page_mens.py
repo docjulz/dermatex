@@ -66,7 +66,7 @@ def product(path, alt, eyebrow, title, text, link_label, href):
 def review(text, name, src):
     return grp('dx-review', p(text, 'dx-review__quote') + p(f'<strong>{name}</strong>') + p(src, 'dx-note'))
 
-BOOK = '/consultation/'
+BOOK = 'https://forms.vagaro.com/6b1ad4b65c46be81d230845f'
 TEL = 'tel:+19493052661'
 out = ''
 

@@ -27,7 +27,7 @@
 <!-- wp:buttons -->
 <div class="wp-block-buttons">
 <!-- wp:button {"style":{"typography":{"textTransform":"uppercase"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#contact" style="text-transform:uppercase">Book a Free Consultation</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://forms.vagaro.com/6b1ad4b65c46be81d230845f" target="_blank" rel="noopener" style="text-transform:uppercase">Book a Free Consultation</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

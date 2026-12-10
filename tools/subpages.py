@@ -74,7 +74,8 @@ def button(label, href, style=None):
         a['className'] = cls
     aj = (' ' + J(a)) if a else ''
     wc = 'wp-block-button' + (' ' + cls if cls else '')
-    return f'<!-- wp:button{aj} -->\n<div class="{wc}"><a class="wp-block-button__link wp-element-button" href="{href}">{label}</a></div>\n<!-- /wp:button -->\n'
+    ext = ' target="_blank" rel="noopener"' if href.startswith('http') else ''
+    return f'<!-- wp:button{aj} -->\n<div class="{wc}"><a class="wp-block-button__link wp-element-button" href="{href}"{ext}>{label}</a></div>\n<!-- /wp:button -->\n'
 
 
 def buttons(*bs, cls=''):
@@ -125,7 +126,7 @@ def ph(label, text, cls=''):
     return f'<!-- wp:paragraph {{"className":"{c}"}} -->\n<p class="{c}"><strong>{label}</strong>{text}</p>\n<!-- /wp:paragraph -->\n'
 
 
-BOOK = '/#contact'
+BOOK = 'https://forms.vagaro.com/6b1ad4b65c46be81d230845f'
 TEL = 'tel:+19493052661'
 
 
