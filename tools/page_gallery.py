@@ -2,15 +2,15 @@ import sys; sys.path.insert(0, '.')
 from pagelib import *
 
 PHOTOS = [
-    ('2025/11/1doc.jpg', 'Dermatex Hair Replacement Laguna Hills CA'),
-    ('2025/08/mens-hair-loss-replacement-options-orange-county.jpg', 'Men’s hair loss replacement options in Orange County'),
     ('2025/02/Dermatex-Men-Results-1.jpg', 'Dermatex men’s hair replacement results'),
     ('2025/02/Dermatex-Women-Results-3.jpg', 'Dermatex women’s hair replacement results'),
-    ('2025/04/womens-hair-replacement-orange-county-ca.jpg', 'Women’s hair replacement in Orange County'),
-    ('2025/04/mens-hair-replacement-procedure-orange-county-ca.jpg', 'Men’s hair replacement fitting in Orange County'),
-    ('2025/02/Dermatex-Orange-County-Hair-Replacement-for-Men.jpg', 'Dermatex hair replacement for men'),
-    ('2025/02/Dermatex-Hair-Replacement-Orange-County-Women.jpg', 'Dermatex hair replacement for women'),
-    ('2024/05/california-custom-mens-hair-replacement-orange-county.jpg', 'Custom men’s hair replacement in Orange County'),
+    ('2023/09/men8.jpg', 'Men’s hair replacement before and after'),
+    ('2025/02/dermatex-hair-replacement-orange-county-ca-womens-hair-replacement.jpg', 'Women’s hair replacement in Orange County'),
+    ('2025/02/Dermatex-Hair-Orange-County-Womens-Wigs.jpg', 'Women’s wigs for hair loss in Orange County'),
+    ('2025/02/Dermatex-Orange-County-Mens-Hair-Replacement-1.jpg', 'Men’s hair replacement in Orange County'),
+    ('2025/02/Dermatex-Hair-Replacement-Orange-County-CA-Men.jpg', 'Dermatex hair replacement for men'),
+    ('2024/05/womens-hair-replacement-laguna-hills.jpg', 'Women’s hair replacement in Laguna Hills'),
+    ('2024/05/custom-womens-hair-replacement-orange-county.jpg', 'Custom women’s hair replacement in Orange County'),
 ]
 VIDEOS = [
     ('1FUz0ImUiQI', 'Virtual reality hair replacement for men'),
