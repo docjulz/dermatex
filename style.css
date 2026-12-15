@@ -752,3 +752,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 @media (max-width: 1099px) {
 	body .dx-hero .dx-slider__ui { display: none; }
 }
+
+/* Footer: Trustindex badge left-aligned under the logo */
+.dx-footer .ti-widget .ti-widget-container { text-align: left !important; }
+.dx-footer .ti-widget .ti-header { margin-left: 0 !important; }
