@@ -746,3 +746,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 @media (max-width: 1099px) {
 	body .dx-hero .dx-slider::after { z-index: 1; pointer-events: none; }
 }
+@media (max-width: 1099px) {
+	body .dx-hero .dx-slider__ui { right: auto; bottom: auto; top: 16px; left: clamp(20px, 5.2vw, 64px); }
+}
