@@ -756,3 +756,12 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 /* Footer: Trustindex badge left-aligned under the logo */
 .dx-footer .ti-widget .ti-widget-container { text-align: left !important; }
 .dx-footer .ti-widget .ti-header { margin-left: 0 !important; }
+
+/* Meet the team: swipeable photo slider (core Gallery block, CSS scroll-snap) */
+.wp-block-gallery.dx-team-slider { display: flex; flex-wrap: nowrap; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0; -webkit-overflow-scrolling: touch; padding-bottom: 12px; margin-top: 8px; }
+.wp-block-gallery.dx-team-slider > .wp-block-image { flex: 0 0 86%; width: auto; margin: 0; scroll-snap-align: start; }
+.wp-block-gallery.dx-team-slider > .wp-block-image img { width: 100%; height: auto; aspect-ratio: 7 / 5; object-fit: cover; border-radius: 16px; display: block; }
+@media (min-width: 700px) { .wp-block-gallery.dx-team-slider > .wp-block-image { flex-basis: calc(50% - 8px); } }
+@media (min-width: 1100px) { .wp-block-gallery.dx-team-slider > .wp-block-image { flex-basis: calc(33.333% - 11px); } }
+.wp-block-gallery.dx-team-slider::-webkit-scrollbar { height: 6px; }
+.wp-block-gallery.dx-team-slider::-webkit-scrollbar-thumb { background: var(--wp--preset--color--gold); border-radius: 3px; }
