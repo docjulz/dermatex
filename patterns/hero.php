@@ -38,7 +38,7 @@
 		<input id="dx-hero-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Your phone number">
 		<button type="submit">Call Me</button>
 	</div>
-	<small>Prefer to choose a time? <a href="#contact">Book a private consultation.</a></small>
+	<small>Prefer to choose a time? <a href="https://forms.vagaro.com/6b1ad4b65c46be81d230845f" target="_blank" rel="noopener">Book a private consultation.</a></small>
 </form>
 <!-- /wp:html -->
 </div>
