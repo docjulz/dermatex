@@ -835,3 +835,6 @@ body .dx-hero .dx-slider__slide img, body .dx-subhero__bg img { transform-origin
   body .dx-hero .dx-flip img { animation-name: dx-kenburns-flip; }
   body .dx-subhero__bg img { animation: dx-kenburns 20s ease-in-out infinite alternate; will-change: transform; }
 }
+
+/* All before/after and result photos anchor top-center */
+.dx-photo img, .dx-product .wp-block-image:not(.dx-focus-hairline) img { object-position: 50% 0%; }
