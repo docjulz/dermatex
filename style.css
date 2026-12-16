@@ -838,3 +838,8 @@ body .dx-hero .dx-slider__slide img, body .dx-subhero__bg img { transform-origin
 
 /* All before/after and result photos anchor top-center */
 .dx-photo img, .dx-product .wp-block-image:not(.dx-focus-hairline) img { object-position: 50% 0%; }
+
+/* Sub-page header logo: top right of the banner on desktop/tablet (not a background image) */
+.dx-subhero .dx-subhero__logo { display: none; position: absolute; top: 24px; right: 24px; z-index: 1; width: 170px; max-width: 40%; margin: 0 !important; }
+.dx-subhero .dx-subhero__logo img { display: block; width: 100%; height: auto; aspect-ratio: auto !important; object-fit: contain; border-radius: 0; animation: none !important; transform: none; }
+@media (min-width: 782px) { .dx-subhero .dx-subhero__logo { display: block; top: 96px; right: max(24px, calc((100% - 1312px) / 2)); width: 320px; } }
