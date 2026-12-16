@@ -769,3 +769,25 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
 /* Before/after sliders: anchor the crop to the top so the top of the head stays visible */
 .dx-compare .dx-compare__pane img { object-position: center top !important; }
+
+/* Hero call-back form (Forminator): label above, phone field + button on one row, US only */
+.dx-callback-wrap { display: grid; gap: 8px; }
+.dx-callback-wrap .forminator-ui.forminator-custom-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin: 0; }
+.dx-callback-wrap .forminator-response-message { flex: 0 0 100%; margin: 0; }
+.dx-callback-wrap .forminator-row { margin: 0; flex: 1 1 200px; }
+.dx-callback-wrap .forminator-row.forminator-row-last { flex: 0 0 auto; }
+.dx-callback-wrap .forminator-col { padding: 0; }
+.dx-callback-wrap .forminator-field { margin: 0; }
+.dx-callback-wrap .forminator-label { display: block; margin-bottom: 8px; font-weight: 700; font-size: 14px; color: inherit; }
+.dx-callback-wrap .forminator-required { display: none; }
+.dx-callback-wrap .forminator-ui .forminator-input, .dx-callback-wrap .forminator-ui input[type="text"] { min-height: 48px; padding: 0 16px; border: 1px solid var(--wp--preset--color--grey); border-radius: 8px; background: #fff; color: var(--wp--preset--color--primary); font-size: 16px; width: 100%; box-sizing: border-box; }
+.dx-callback-wrap .iti__country-container { display: none !important; }
+.dx-callback-wrap .iti input.forminator-input { padding-left: 16px !important; }
+.dx-callback-wrap button.forminator-button-submit { min-height: 48px; padding: 0 24px; border: 0; border-radius: 8px; background: var(--wp--preset--color--primary); color: var(--wp--preset--color--canvas); font-weight: 700; cursor: pointer; }
+.dx-callback-wrap button.forminator-button-submit:hover { background: var(--wp--preset--color--hover); }
+.dx-callback-wrap .forminator-error-message, .dx-callback-wrap .forminator-response-message { font-size: 14px; }
+.dx-callback-note { font-size: 14px; color: var(--wp--preset--color--muted); }
+.dx-hero .dx-callback-wrap .forminator-label, .dx-hero .dx-callback-note, .dx-hero .dx-callback-note a { color: #fff; }
+.dx-hero .dx-callback-wrap button.forminator-button-submit { background: var(--wp--preset--color--gold); color: var(--wp--preset--color--primary); }
+.dx-hero .dx-callback-wrap .forminator-response-message.forminator-success { background: rgba(255,255,255,.12); color: #fff; }
+.dx-hero .dx-callback-wrap .forminator-error-message { color: #ffb4b4; }
