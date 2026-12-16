@@ -765,3 +765,4 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 @media (min-width: 1100px) { .wp-block-gallery.dx-team-slider > .wp-block-image { flex-basis: calc(33.333% - 11px); } }
 .wp-block-gallery.dx-team-slider::-webkit-scrollbar { height: 6px; }
 .wp-block-gallery.dx-team-slider::-webkit-scrollbar-thumb { background: var(--wp--preset--color--gold); border-radius: 3px; }
+.wp-block-gallery.dx-team-slider { margin-top: 40px; }
