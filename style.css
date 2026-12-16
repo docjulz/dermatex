@@ -766,3 +766,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .wp-block-gallery.dx-team-slider::-webkit-scrollbar { height: 6px; }
 .wp-block-gallery.dx-team-slider::-webkit-scrollbar-thumb { background: var(--wp--preset--color--gold); border-radius: 3px; }
 .wp-block-gallery.dx-team-slider { margin-top: 40px; }
+
+/* Before/after sliders: anchor the crop to the top so the top of the head stays visible */
+.dx-compare .dx-compare__pane img { object-position: center top !important; }
