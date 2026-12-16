@@ -1,5 +1,5 @@
-.dx-compare { --dx-pos: 50%; margin: 0; }
-.dx-compare__stage { position: relative; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: #ddd; touch-action: pan-y; }
+.dx-compare { --dx-pos: 50%; margin: 0 auto; max-width: 480px; }
+.dx-compare__stage { position: relative; aspect-ratio: 39 / 50; border-radius: 16px; overflow: hidden; background: #ddd; touch-action: pan-y; }
 .dx-compare__pane { position: absolute; inset: 0; }
 .dx-compare__pane img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; border-radius: 0; }
 .dx-compare__before { clip-path: inset(0 calc(100% - var(--dx-pos)) 0 0); }
