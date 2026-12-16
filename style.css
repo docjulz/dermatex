@@ -828,10 +828,9 @@ body .dx-hero .dx-slider__slide, body .dx-subhero__bg { overflow: hidden; }
 body .dx-hero .dx-slider__slide img, body .dx-subhero__bg img { transform-origin: 50% 0%; }
 @keyframes dx-kenburns { from { transform: scale(1) translate3d(0,0,0); } to { transform: scale(1.12) translate3d(-2%,0,0); } }
 @keyframes dx-kenburns-flip { from { transform: scaleX(-1) scale(1) translate3d(0,0,0); } to { transform: scaleX(-1) scale(1.12) translate3d(-2%,0,0); } }
+/* Continuous, slow zoom that never restarts, so slide changes have no jump */
 @media (prefers-reduced-motion: no-preference) {
-  body .dx-hero .dx-slider__slide img { transform: scale(1.12) translate3d(-2%,0,0); }
-  body .dx-hero .dx-flip img { transform: scaleX(-1) scale(1.12) translate3d(-2%,0,0); }
-  body .dx-hero .dx-slider__slide.is-active img { animation: dx-kenburns 3.8s linear forwards; }
-  body .dx-hero .dx-flip.is-active img, body .dx-hero .is-active .dx-flip img { animation-name: dx-kenburns-flip; }
-  body .dx-subhero__bg img { animation: dx-kenburns 16s ease-in-out infinite alternate; }
+  body .dx-hero .dx-slider__slide img { animation: dx-kenburns 14s ease-in-out infinite alternate; will-change: transform; }
+  body .dx-hero .dx-flip img { animation-name: dx-kenburns-flip; }
+  body .dx-subhero__bg img { animation: dx-kenburns 20s ease-in-out infinite alternate; will-change: transform; }
 }
