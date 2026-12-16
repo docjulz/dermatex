@@ -809,6 +809,5 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .dx-why-media .dx-slider__btn { background: rgba(17, 27, 46, .6); }
 
 /* Footer: ChatGPT mention under the Google rating */
-.dx-footer__ai { margin: 12px 0 0; font-size: 13px; line-height: 1.6; color: var(--wp--preset--color--surface); opacity: .9; }
-.dx-footer__ai-by { white-space: nowrap; }
-.dx-footer__ai img { display: inline-block; height: 16px; width: auto; vertical-align: -3px; margin-left: 4px; }
+.dx-footer__ai { margin: 14px 0 0; font-size: 13px; line-height: 1.6; color: var(--wp--preset--color--surface); opacity: .9; }
+.dx-footer__ai img { display: inline-block; height: 16px; width: auto; vertical-align: -3px; margin-right: 4px; }
