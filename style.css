@@ -821,8 +821,9 @@ body .dx-subhero::before { background: rgba(17,27,46,var(--dx-banner-overlay)); 
 
 /* Banners: anchor to top; Ken Burns zoom grows from the top edge (v0.7.8) */
 body .dx-hero .dx-slider__slide:nth-child(1) img { object-position: 80% 0%; }
-body .dx-hero .dx-slider__slide:nth-child(2) img { object-position: 85% 0%; }
-body .dx-hero .dx-slider__slide:nth-child(3) img, body .dx-hero .dx-slider__slide:nth-child(4) img { object-position: 50% 0%; }
+body .dx-hero .dx-slider__slide:nth-child(2) img { object-position: 72% 0%; }
+body .dx-hero .dx-slider__slide:nth-child(3) img { object-position: 78% 0%; }
+body .dx-hero .dx-slider__slide:nth-child(4) img { object-position: 66% 0%; }
 body .dx-subhero__bg img { object-position: 50% 0%; }
 body .dx-hero .dx-slider__slide, body .dx-subhero__bg { overflow: hidden; }
 body .dx-hero .dx-slider__slide img, body .dx-subhero__bg img { transform-origin: 50% 0%; }
