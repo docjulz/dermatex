@@ -795,3 +795,15 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 /* Before/after sliders: match the portrait source photos (no heavy crop), cap width so small originals stay sharp */
 .dx-compare { margin-inline: auto; max-width: 480px; }
 .dx-compare .dx-compare__stage { aspect-ratio: 39 / 50; }
+
+/* Homepage "Why Dermatex": photo slider beside the points */
+.dx-why-split { display: grid; gap: 40px; align-items: center; }
+@media (min-width: 900px) { .dx-why-split { grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 72px; } .dx-why-split .dx-why-media { order: -1; } }
+.dx-why-split .dx-why { grid-template-columns: 1fr; gap: 0; }
+.dx-why-split .dx-why li { padding: 20px 0; }
+.dx-why-split .dx-why li:last-child { border-bottom: 2px solid var(--wp--preset--color--gold); }
+.dx-why-media { width: 100%; max-width: 440px; margin-inline: auto; }
+.dx-why-media .dx-slider { aspect-ratio: 4 / 5; border-radius: 16px; }
+.dx-why-media .dx-slider__slide img { object-position: center top; }
+.dx-why-media .dx-slider__ui { right: 14px; bottom: 14px; }
+.dx-why-media .dx-slider__btn { background: rgba(17, 27, 46, .6); }
