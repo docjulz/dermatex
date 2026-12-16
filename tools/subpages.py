@@ -154,7 +154,7 @@ def contact_band(style='canvas', heading='Schedule your private consultation'):
         grp(eyebrow('Visit Laguna Hills') + p('23201 Mill Creek Dr #225<br>Laguna Hills, CA 92653'), 'dx-stack') +
         grp(eyebrow('Studio hours') + p('Tue–Sat 9:00am–6:00pm'), 'dx-stack'),
         'dx-contact__info')
-    zoom = p('<a href="/#contact">Virtual Zoom consult ↗</a>', 'dx-contact__zoom')
+    zoom = p('<a href="/consultation/">Virtual Zoom consult ↗</a>', 'dx-contact__zoom')
     return band(style, head + info + zoom, cls='dx-contact', anchor=None)
 
 

@@ -473,7 +473,7 @@
 <!-- wp:buttons -->
 <div class="wp-block-buttons">
 <!-- wp:button {"className":"is-style-gold"} -->
-<div class="wp-block-button is-style-gold"><a class="wp-block-button__link wp-element-button" href="/#contact">Book a consultation for a personalized quote</a></div>
+<div class="wp-block-button is-style-gold"><a class="wp-block-button__link wp-element-button" href="https://forms.vagaro.com/6b1ad4b65c46be81d230845f" target="_blank" rel="noopener">Book a consultation for a personalized quote</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
@@ -774,7 +774,7 @@
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"dx-contact__zoom"} -->
-<p class="dx-contact__zoom"><a href="/#contact">Virtual Zoom consult ↗</a></p>
+<p class="dx-contact__zoom"><a href="/consultation/">Virtual Zoom consult ↗</a></p>
 <!-- /wp:paragraph -->
 
 </div>

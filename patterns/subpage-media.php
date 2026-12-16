@@ -390,7 +390,7 @@
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"dx-contact__zoom"} -->
-<p class="dx-contact__zoom"><a href="/#contact">Virtual Zoom consult ↗</a></p>
+<p class="dx-contact__zoom"><a href="/consultation/">Virtual Zoom consult ↗</a></p>
 <!-- /wp:paragraph -->
 
 </div>

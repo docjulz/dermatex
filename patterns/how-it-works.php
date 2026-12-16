@@ -53,7 +53,7 @@
 <p>Hair systems made around your look and lifestyle.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="/#contact">Learn more →</a></p>
+<p><a href="/contact/">Learn more →</a></p>
 <!-- /wp:paragraph -->
 
 </div>
@@ -75,7 +75,7 @@
 <p>Personal solutions for fuller-looking, natural hair.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="/#contact">Learn more →</a></p>
+<p><a href="/contact/">Learn more →</a></p>
 <!-- /wp:paragraph -->
 
 </div>
@@ -97,7 +97,7 @@
 <p>Thoughtful options for your own hair-loss journey.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="/#contact">Learn more →</a></p>
+<p><a href="/contact/">Learn more →</a></p>
 <!-- /wp:paragraph -->
 
 </div>
@@ -119,7 +119,7 @@
 <p>A custom addition, matched to your personal style.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="/#contact">Learn more →</a></p>
+<p><a href="/contact/">Learn more →</a></p>
 <!-- /wp:paragraph -->
 
 </div>
