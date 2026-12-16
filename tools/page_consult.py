@@ -12,7 +12,7 @@ out += steps_block('soft', [
 out += form_block('canvas', 'Let’s talk about you', 'Request your consultation',
                   'Send us a few details and we will get back to you during studio hours. Prefer to talk? Call (949) 305-2661.',
                   p('Prefer Zoom? Mention it in your message and we will set up a virtual consultation.') +
-                  p('Studio hours: Tue–Sat 9:00am–6:00pm · Sun–Mon closed', 'dx-note'))
+                  p('Studio hours: Tue–Sat 9:00am–6:00pm', 'dx-note'))
 out += faq_block([
     ('Is the consultation really free?', 'Yes. The consultation is free and private.'),
     ('How long does it take?', 'About one hour.'),

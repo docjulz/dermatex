@@ -180,7 +180,7 @@ head = grp('dx-contact__head', grp('dx-stack', p('Let’s talk about you', 'dx-e
 info = grp('dx-contact__info',
            grp('dx-stack', p('Call the studio', 'dx-eyebrow') + p(f'<a href="{TEL}">(949) 305-2661</a>')) +
            grp('dx-stack', p('Visit Laguna Hills', 'dx-eyebrow') + p('<a href="https://maps.app.goo.gl/XzdoxBuNySrudMFd7">23201 Mill Creek Dr #225<br>Laguna Hills, CA 92653</a>')) +
-           grp('dx-stack', p('Studio hours', 'dx-eyebrow') + p('Tue–Sat 9:00am–6:00pm<br>Sun–Mon closed')))
+           grp('dx-stack', p('Studio hours', 'dx-eyebrow') + p('Tue–Sat 9:00am–6:00pm')))
 out += grp('dx-section is-style-band-canvas dx-contact', grp('dx-stack', head + info + p(f'<a href="{BOOK}">Virtual Zoom consult ↗</a>', 'dx-contact__zoom'), align='wide'), tag='section')
 
 open(sys.argv[1], 'w').write(out)
