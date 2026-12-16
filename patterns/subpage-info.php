@@ -526,7 +526,7 @@
 <p class="dx-eyebrow">Studio hours</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Mon–Fri 9–6 · Sat 9–5<br>Sun closed</p>
+<p>Tue–Sat 9:00am–6:00pm<br>Sun–Mon closed</p>
 <!-- /wp:paragraph -->
 
 </div>

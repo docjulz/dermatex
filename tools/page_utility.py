@@ -27,7 +27,7 @@ access = page('', 'Accessibility Statement', 'We want everyone to be able to use
 
 thanks = hero_block('Thank you', 'Thank You', 'We have received your message and will be in touch during studio hours.', BG, kind='service')
 thanks += section('white', grp('dx-stack', p('What happens next', 'dx-eyebrow') + h('A specialist will follow up with you.') +
-    p('Studio hours: Mon–Fri 9:00am–6:00pm · Sat 9:00am–5:00pm · Sun closed.') +
+    p('Studio hours: Tue–Sat 9:00am–6:00pm · Sun–Mon closed.') +
     p('In the meantime, you may like to read the questions we hear most, or see our clients’ stories.') +
     btns(btn('Read the FAQ', '/how-it-works/faq/', 'is-style-secondary') + btn('See client stories', '/stories/', 'is-style-gold'))))
 

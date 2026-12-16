@@ -24,7 +24,7 @@ out += section('soft', grp('dx-stack', p('Our team', 'dx-eyebrow') + h('Meet the
 out += section('canvas', grp('dx-grid dx-grid--2 dx-split',
     grp('dx-stack', p('Visit the studio', 'dx-eyebrow') + h('A private studio in Laguna Hills.') +
         p('23201 Mill Creek Dr #225<br>Laguna Hills, CA 92653') +
-        p('Mon–Fri 9:00am–6:00pm<br>Sat 9:00am–5:00pm<br>Sun closed') +
+        p('Tue–Sat 9:00am–6:00pm<br>Sun–Mon closed') +
         btns(btn('Contact us', '/contact/', 'is-style-gold'))) +
     img(*MEN, 'dx-split__img')))
 out += sticky_block()
