@@ -207,3 +207,17 @@ add_filter( 'post_thumbnail_id', function ( $thumbnail_id, $post ) {
 	}
 	return $placeholder ?: $thumbnail_id;
 }, 10, 2 );
+
+/**
+ * Journal archive: six cards per page at /blog/page/N/ (crawlable links), leaving out
+ * the newest post because the "Featured" band above the grid already shows it.
+ */
+add_action( 'pre_get_posts', function ( $query ) {
+	if ( is_admin() || ! $query->is_main_query() || ! $query->is_home() || $query->is_feed() ) {
+		return;
+	}
+	$featured = get_posts( array( 'numberposts' => 1, 'fields' => 'ids' ) );
+	$query->set( 'posts_per_page', 6 );
+	$query->set( 'ignore_sticky_posts', true );
+	$query->set( 'post__not_in', $featured );
+} );
